@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 58" width="920" height="58" role="img" aria-label="Typing line: Robotics, AI, System Design, Software Engineering">
+  <style>
+    .line { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 20px; font-weight: 700; }
+    .t1 { opacity: 0; animation: cycle 16s infinite ease-in-out 0s; }
+    .t2 { opacity: 0; animation: cycle 16s infinite ease-in-out 4s; }
+    .t3 { opacity: 0; animation: cycle 16s infinite ease-in-out 8s; }
+    .t4 { opacity: 0; animation: cycle 16s infinite ease-in-out 12s; }
+    .cursor { animation: blink 1.4s infinite ease-in-out; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(6px); }
+      6% { opacity: 1; transform: translateY(0); }
+      21% { opacity: 1; transform: translateY(0); }
+      26% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 0; }
+    }
+    @keyframes blink {
+      0%, 45% { opacity: 1; }
+      55%, 100% { opacity: 0.15; }
+    }
+  </style>
+  <rect x="1" y="1" width="918" height="56" rx="10" fill="#141321" stroke="#3c2650" stroke-width="1.5"/>
+  <text x="26" y="36" class="line" fill="#fe428e">&gt;_</text>
+  <text x="64" y="36" class="line" fill="#b9a8c9">FOCUS //</text>
+  <g transform="translate(182, 36)">
+    <text class="line t1" fill="#f8d847">Robotics  ·  Embedded + ROS 2</text>
+    <text class="line t2" fill="#fe428e">AI  ·  Local LLMs &amp; Computer Vision</text>
+    <text class="line t3" fill="#f8d847">System Design  ·  Reliable Pipelines</text>
+    <text class="line t4" fill="#ff8f9e">Software Engineering  ·  C++ / Rust / Python</text>
+  </g>
+  <rect x="886" y="18" width="9" height="22" rx="1.5" fill="#f8d847" class="cursor"/>
+</svg>
