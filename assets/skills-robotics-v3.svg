@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 196" width="1020" height="196" role="img" aria-label="Robotics &amp; Embedded: ROS 2, Arduino, STM32, ESP32-CAM, Nav2 / SLAM, LoRa / UDP">
     <style>
-    @keyframes driftA { 0%, 100% { transform: translate3d(0, -6px, 0); } 50% { transform: translate3d(0, 6px, 0); } }
-    @keyframes driftB { 0%, 100% { transform: translate3d(0, 6px, 0); } 50% { transform: translate3d(0, -6px, 0); } }
-    @keyframes driftC { 0%, 100% { transform: translate3d(0, -4px, 0); } 50% { transform: translate3d(0, 7px, 0); } }
-    @keyframes driftD { 0%, 100% { transform: translate3d(0, 7px, 0); } 50% { transform: translate3d(0, -4px, 0); } }
+    @keyframes driftA { 0%, 100% { transform: translate3d(0, -11px, 0); } 50% { transform: translate3d(0, 9px, 0); } } 50% { transform: translate3d(0, 6px, 0); } }
+    @keyframes driftB { 0%, 100% { transform: translate3d(0, 9px, 0); } 50% { transform: translate3d(0, -11px, 0); } } 50% { transform: translate3d(0, -6px, 0); } }
+    @keyframes driftC { 0%, 100% { transform: translate3d(0, -9px, 0); } 50% { transform: translate3d(0, 10px, 0); } } 50% { transform: translate3d(0, 7px, 0); } }
+    @keyframes driftD { 0%, 100% { transform: translate3d(0, 10px, 0); } 50% { transform: translate3d(0, -9px, 0); } } 50% { transform: translate3d(0, -4px, 0); } }
     .flt { will-change: transform; }
-    .f0 { animation: driftC 7.47s cubic-bezier(0.37, 0, 0.63, 1) -1.65s infinite; }
-    .f1 { animation: driftB 8.73s cubic-bezier(0.37, 0, 0.63, 1) -4.81s infinite; }
-    .f2 { animation: driftA 8.73s cubic-bezier(0.37, 0, 0.63, 1) -5.54s infinite; }
-    .f3 { animation: driftB 9.13s cubic-bezier(0.37, 0, 0.63, 1) -1.33s infinite; }
-    .f4 { animation: driftC 8.59s cubic-bezier(0.37, 0, 0.63, 1) -2.61s infinite; }
-    .f5 { animation: driftD 6.61s cubic-bezier(0.37, 0, 0.63, 1) -4.57s infinite; }
+    .f0 { animation: driftC 3.38s cubic-bezier(0.37, 0, 0.63, 1) -0.92s infinite; }
+    .f1 { animation: driftB 3.39s cubic-bezier(0.37, 0, 0.63, 1) -2.74s infinite; }
+    .f2 { animation: driftA 3.71s cubic-bezier(0.37, 0, 0.63, 1) -3.14s infinite; }
+    .f3 { animation: driftB 3.48s cubic-bezier(0.37, 0, 0.63, 1) -3.22s infinite; }
+    .f4 { animation: driftC 3.34s cubic-bezier(0.37, 0, 0.63, 1) -1.13s infinite; }
+    .f5 { animation: driftD 3.36s cubic-bezier(0.37, 0, 0.63, 1) -2.74s infinite; }
   </style>
 <defs>
     <linearGradient id="sd_robo" x1="0" y1="0" x2="1" y2="1">

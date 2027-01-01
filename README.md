@@ -30,19 +30,19 @@
 
 ## 🛠 Skills & Stack
 
-<img src="./assets/skills-languages-v2.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML5, CSS3, Bash, CMake, MySQL" width="100%" />
+<img src="./assets/skills-languages-v3.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML5, CSS3, Bash, CMake, MySQL" width="100%" />
 
 <br/><br/>
 
-<img src="./assets/skills-robotics-v2.svg" alt="Robotics and Embedded: ROS 2, Arduino, STM32, ESP32-CAM, Nav2 / SLAM, LoRa / UDP" width="100%" />
+<img src="./assets/skills-robotics-v3.svg" alt="Robotics and Embedded: ROS 2, Arduino, STM32, ESP32-CAM, Nav2 / SLAM, LoRa / UDP" width="100%" />
 
 <br/><br/>
 
-<img src="./assets/skills-ai-agents-v2.svg" alt="AI, Vision and Coding Agents: OpenCV, TensorFlow, scikit-learn, YOLO v8/11, Ollama, Codex, Claude Code, Antigravity, Open Models" width="100%" />
+<img src="./assets/skills-ai-agents-v3.svg" alt="AI, Vision and Coding Agents: OpenCV, TensorFlow, scikit-learn, YOLO v8/11, Ollama, Codex, Claude Code, Antigravity, Open Models" width="100%" />
 
 <br/><br/>
 
-<img src="./assets/skills-platforms-v2.svg" alt="Platforms and Dev Tools: Git, GitHub, VS Code, Jupyter, Anaconda, Windows, Ubuntu Linux, React, Vite, Tauri v2, PyQt5, SQLite, GitHub Actions" width="100%" />
+<img src="./assets/skills-platforms-v3.svg" alt="Platforms and Dev Tools: Git, GitHub, VS Code, Jupyter, Anaconda, Windows, Ubuntu Linux, React, Vite, Tauri v2, PyQt5, SQLite, GitHub Actions" width="100%" />
 
 </div>
 
