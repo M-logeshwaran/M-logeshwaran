@@ -1,48 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 132" width="920" height="132" role="img" aria-label="WINDOWS_GAME_TOOLS mission banner: GameFun (8-store controller launcher &amp; tuning) + NexusInput (DirectInput to Xbox 360 bridge).">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 144" width="920" height="144" role="img" aria-label="WINDOWS_GAME_TOOLS mission banner with neon game controller icon">
   <defs>
-    <linearGradient id="mb_wgt" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#141321"/>
-      <stop offset="65%" stop-color="#211632"/>
-      <stop offset="100%" stop-color="#351d45"/>
+    <linearGradient id="bwBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171026"/>
+      <stop offset="55%" stop-color="#27143e"/>
+      <stop offset="100%" stop-color="#3c184c"/>
     </linearGradient>
-    <linearGradient id="bar_wgt" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#fe428e"/>
-      <stop offset="100%" stop-color="#c084fc"/>
-    </linearGradient>
+    <pattern id="pix" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#c084fc" stroke-width="0.6" opacity="0.16"/>
+    </pattern>
   </defs>
-  <rect x="1" y="1" width="918" height="130" rx="14" fill="url(#mb_wgt)" stroke="#fe428e" stroke-opacity="0.55" stroke-width="1.4"/>
-  <rect x="0" y="0" width="8" height="132" rx="4" fill="url(#bar_wgt)"/>
-
-  <!-- Left glowing emblem -->
-  <g transform="translate(36, 28)">
-    <rect width="76" height="76" rx="16" fill="#181326" stroke="#fe428e" stroke-opacity="0.7" stroke-width="1.4"/>
-    <circle cx="38" cy="38" r="24" fill="#fe428e" fill-opacity="0.14"/>
-    <text x="38" y="44" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#c084fc">PAD</text>
+  <rect x="1" y="1" width="918" height="142" rx="14" fill="url(#bwBg)" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.5"/>
+  <rect x="1" y="1" width="918" height="142" rx="14" fill="url(#pix)"/>
+  <rect x="1" y="1" width="918" height="5" rx="3" fill="#fe428e" opacity="0.75"/>
+  <!-- Floating arcade diamonds on right -->
+  <g transform="translate(830, 72)" opacity="0.75">
+    <rect x="-18" y="-18" width="36" height="36" rx="7" fill="none" stroke="#fe428e" stroke-width="2" transform="rotate(45)">
+      <animateTransform attributeName="transform" type="rotate" values="45;135;45" dur="14s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="0" cy="0" r="6" fill="#f8d847">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
   </g>
-
-  <!-- Text block -->
-  <g transform="translate(136, 26)">
-    <rect x="0" y="0" width="196" height="20" rx="10" fill="#fe428e" fill-opacity="0.2" stroke="#fe428e" stroke-opacity="0.65"/>
-    <circle cx="11" cy="10" r="3" fill="#c084fc">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/>
-    </circle>
-    <text x="20" y="14" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#c084fc" letter-spacing="0.8">WINDOWS · DESKTOP APPS</text>
-
-    <text x="0" y="48" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800" fill="#fff7fb">WINDOWS_GAME_TOOLS</text>
-    <text x="0" y="70" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" fill="#e0d0e7">GameFun (8-store controller launcher &amp; tuning) + NexusInput (DirectInput to Xbox 360 bridge).</text>
-    <text x="0" y="92" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#b9a8c9"><tspan fill="#fe428e">STACK</tspan>  Tauri v2 · Rust · React · TypeScript · SQLite · Python · PyQt5</text>
+  <!-- Actual detailed Game Controller Icon -->
+  <g transform="translate(28, 28)">
+    <rect width="90" height="88" rx="16" fill="#130d21" stroke="#fe428e" stroke-opacity="0.7" stroke-width="1.4"/>
+    <g transform="translate(11, 21)">
+      <path d="M16 14 C10 14 5 19 4 28 L2 40 C1.5 45 5.5 49 10 47 L20 38 H48 L58 47 C62.5 49 66.5 45 66 40 L64 28 C63 19 58 14 52 14 Z" fill="#2b1944" stroke="#c084fc" stroke-width="2"/>
+      <!-- D-pad -->
+      <path d="M16 22 v10 M11 27 h10" stroke="#f8d847" stroke-width="3" stroke-linecap="round"/>
+      <!-- Analog sticks -->
+      <circle cx="26" cy="34" r="3.4" fill="#130d21" stroke="#fe428e" stroke-width="1.6"/>
+      <circle cx="42" cy="34" r="3.4" fill="#130d21" stroke="#fe428e" stroke-width="1.6"/>
+      <!-- Face buttons -->
+      <circle cx="52" cy="22" r="2.2" fill="#f8d847"/>
+      <circle cx="57" cy="27" r="2.2" fill="#fe428e"/>
+      <circle cx="52" cy="32" r="2.2" fill="#34d399"/>
+      <circle cx="47" cy="27" r="2.2" fill="#38bdf8"/>
+    </g>
   </g>
-
-  <!-- Right subtle animated signal arc -->
-  <g transform="translate(860, 66)" fill="none" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1.5">
-    <circle r="16" stroke-dasharray="6 6">
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="28" stroke="#fe428e" stroke-opacity="0.25" stroke-dasharray="3 9">
-      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="4" fill="#c084fc" opacity="0.85">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.2s" repeatCount="indefinite"/>
-    </circle>
+  <!-- Text -->
+  <g transform="translate(142, 30)">
+    <rect x="0" y="0" width="194" height="20" rx="10" fill="#fe428e" fill-opacity="0.2" stroke="#fe428e" stroke-opacity="0.65"/>
+    <circle cx="11" cy="10" r="3" fill="#fe428e"/>
+    <text x="20" y="14" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#f9a8d4" letter-spacing="0.8">WINDOWS · DESKTOP APPS</text>
+    <text x="0" y="50" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="800" fill="#fdf4ff">WINDOWS_GAME_TOOLS</text>
+    <text x="0" y="72" font-family="system-ui, Segoe UI, sans-serif" font-size="13.2" fill="#e9d5ff">GameFun (8-store controller launcher &amp; tuning) + NexusInput (DirectInput → XInput bridge)</text>
+    <text x="0" y="95" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#c4b5fd"><tspan fill="#fe428e">STACK</tspan>  Tauri v2 · Rust · React · TypeScript · SQLite · Python · PyQt5 · ViGEmBus</text>
   </g>
 </svg>

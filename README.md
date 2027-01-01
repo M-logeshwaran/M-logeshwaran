@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- 1. HERO (animated sunset, shooting star, shimmering title, lone rider & rover) -->
-<img src="./assets/hero.svg" alt="Animated Frontier Mission Control sunset banner featuring M Logeshwaran (LOKI), shooting star, rotating orbital rings, lone rider, and rolling rover" width="100%" />
+<!-- 1. HERO (fixed sun, blinking stars, falling asteroid, parallax scrolling mountains, galloping horse & rolling rover) -->
+<img src="./assets/hero.svg" alt="Animated Frontier Mission Control sunset banner: fixed sun, twinkling stars, falling asteroid, scrolling parallax mountains, galloping lone rider, and rolling rover with dust trail" width="100%" />
 
 <br/><br/>
 
@@ -12,7 +12,7 @@
 
 <br/>
 
-<!-- 3. TERMINAL ABOUT ME -->
+<!-- 3. TERMINAL ABOUT ME (auto-synced LEET_CODE count) -->
 <div align="center">
 <img src="./assets/terminal.svg" alt="Mission log terminal introducing M Logeshwaran (LOKI), Sri Sairam Engineering College, and Team Ad Astra" width="100%" />
 </div>
@@ -21,7 +21,7 @@
 
 ## 🎯 Current Missions
 
-- **DSA (C++)** — Grinding patterns daily in [`LEET_CODE`](https://github.com/M-logeshwaran/LEET_CODE) (`75` accepted solutions: `50` Easy, `24` Medium, `1` Hard).
+- **DSA (C++)** — Grinding patterns daily in [`LEET_CODE`](https://github.com/M-logeshwaran/LEET_CODE) (<b><!-- LEETCODE_COUNT_START -->75<!-- LEETCODE_COUNT_END --></b> accepted solutions).
 - **Robotics** — Building ROS 2 rover software and embedded firmware with **Team Ad Astra**.
 - **AI Tools & Vision** — Exploring computer vision (`OpenCV`, `YOLO`, `Keras`) and local LLM workflows (`Ollama`).
 - **Fun & Self-Made Projects with AI Agents** — Building experiments and side tools using **Codex**, **Claude Code**, **Antigravity**, local **Ollama**, and **open-source models**.
@@ -32,9 +32,9 @@
 
 ## 🛠 Skills & Stack
 
-*Hover any floating tile for details — each icon shows its name right underneath.*
+*Real brand icons — floating smoothly with names below and hover tooltips.*
 
-<img src="./assets/skills-languages.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML, CSS, Bash, CMake, MySQL" width="100%" />
+<img src="./assets/skills-languages.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML5, CSS3, Bash, CMake, MySQL" width="100%" />
 
 <br/><br/>
 
@@ -46,7 +46,7 @@
 
 <br/><br/>
 
-<img src="./assets/skills-platforms.svg" alt="Platforms and Dev Tools: Git, GitHub, VS Code, Jupyter (Anaconda), Windows, Ubuntu Linux, React, Vite, Tauri, PyQt5, SQLite, GitHub Actions" width="100%" />
+<img src="./assets/skills-platforms.svg" alt="Platforms and Dev Tools: Git, GitHub, VS Code, Jupyter, Anaconda, Windows, Ubuntu Linux, React, Vite, Tauri v2, PyQt5, SQLite, GitHub Actions" width="100%" />
 
 </div>
 
@@ -57,54 +57,40 @@
 <div align="center">
 
 <a href="https://github.com/M-logeshwaran/MINING_MONITOR_ROVER">
-  <img src="./assets/banner-rover.svg" alt="MINING_MONITOR_ROVER banner — Prototype autonomous 6-wheel underground mine safety rover" width="100%" />
+  <img src="./assets/banner-rover.svg" alt="MINING_MONITOR_ROVER — underground mine safety rover prototype with 6-wheel rover icon" width="100%" />
 </a>
 <p><sub><em>Prototype: software-tested and simulated; rollover recovery &amp; motor firmware are not yet hardware-verified or field-certified.</em></sub></p>
 
 <br/>
 
 <a href="https://github.com/M-logeshwaran/PROJECT_JARVIS_">
-  <img src="./assets/banner-jarvis.svg" alt="PROJECT_JARVIS_ banner — Linux terminal and voice AI assistant powered by local Ollama models" width="100%" />
+  <img src="./assets/banner-jarvis.svg" alt="PROJECT_JARVIS_ — Linux terminal and voice AI assistant powered by local Ollama models" width="100%" />
 </a>
 <p><sub><em>AI models run locally with Ollama; voice I/O (<code>recognize_google</code>, <code>edge-tts</code>) and web search use online services.</em></sub></p>
 
 <br/>
 
 <a href="https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS">
-  <img src="./assets/banner-gametools.svg" alt="WINDOWS_GAME_TOOLS banner — GameFun launcher and NexusInput controller bridge" width="100%" />
+  <img src="./assets/banner-gametools.svg" alt="WINDOWS_GAME_TOOLS — GameFun launcher and NexusInput controller bridge" width="100%" />
 </a>
 <p><sub><em>GameFun source is <code>v0.3.0</code>; pre-built installer in <code>Direct_Download/</code> is <code>v0.1.0</code>.</em></sub></p>
 
 <br/>
 
 <a href="https://github.com/M-logeshwaran/ROS2_WORK">
-  <img src="./assets/banner-ros2.svg" alt="ROS2_WORK banner — Dataset capture, rock and soil ML classifiers, joystick tester and PDF report node" width="100%" />
+  <img src="./assets/banner-ros2.svg" alt="ROS2_WORK — rock and soil ML classifiers, joystick tester and PDF report node" width="100%" />
 </a>
 
 </div>
 
 <img src="./assets/divider.svg" alt="Animated rover crossing the frontier ridge" width="100%" />
 
-## 📚 Training Grounds
-
-| Repository | Focus | Stack | Notes |
-| :--- | :--- | :--- | :--- |
-| [**`LEET_CODE`**](https://github.com/M-logeshwaran/LEET_CODE) | DSA problem archive | C++, Python (Actions) | `75` accepted solutions (`50E / 24M / 1H`), auto-updated READMEs |
-| [**`PYTHON_WORK`**](https://github.com/M-logeshwaran/PYTHON_WORK) | CLI games, TCP sockets, MySQL DBMS & **OpenCV** | Python, OpenCV, MySQL | Includes `OPENCV_LEARN/` (`STEP_1`–`STEP_8`) & webcam arrow detector |
-| [**`HAND_WRITTEN_NOTES`**](https://github.com/M-logeshwaran/HAND_WRITTEN_NOTES) | Study notes & PDFs | Markdown, PDF | `5` scanned notebooks (`~91 MB`) + `39` searchable `.md` chapters |
-| [**`C_WORK`**](https://github.com/M-logeshwaran/C_WORK) | C fundamentals & DSA | C (C99 / GCC) | `29` `BASICS/` programs + `3` sorts + singly linked list |
-| [**`HTML_CSS_WORK`**](https://github.com/M-logeshwaran/HTML_CSS_WORK) | Early multi-page static website | HTML5, CSS3 | `17`-page gaming showcase hosted on Neocities (zero JS) |
-
-*(Note: `PYTHON_OPENCV` is no longer a separate public repo — its OpenCV lessons and arrow detector now live inside [`PYTHON_WORK`](https://github.com/M-logeshwaran/PYTHON_WORK).)*
-
----
-
 ## 📡 Telemetry
 
 <div align="center">
 
-<!-- Generated daily by .github/workflows/telemetry.yml -->
-<img src="./assets/telemetry-stats.svg" alt="GitHub mission telemetry stats and top languages by repository bytes for M-logeshwaran" width="100%" />
+<!-- Auto-synced on push, daily cron & manual run by .github/workflows/telemetry.yml -->
+<img src="./assets/telemetry-stats.svg" alt="GitHub mission telemetry stats, top languages, and latest repo push for M-logeshwaran" width="100%" />
 
 <br/><br/>
 

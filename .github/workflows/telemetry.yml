@@ -1,6 +1,12 @@
-name: Update Telemetry Stats Card
+name: Update Telemetry & Intro Details
 
 on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - "assets/telemetry-stats.svg"
+      - "profile-3d-contrib/**"
   schedule:
     - cron: "17 2 * * *"
   workflow_dispatch:
@@ -20,19 +26,19 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate telemetry-stats.svg
+      - name: Refresh telemetry stats, terminal & README counts
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: M-logeshwaran
-        run: python3 scripts/generate_telemetry.py --out assets/telemetry-stats.svg
+        run: python3 scripts/generate_telemetry.py --out assets/telemetry-stats.svg --terminal assets/terminal.svg --readme README.md
 
-      - name: Commit updated stats card if changed
+      - name: Commit updated intro details if changed
         run: |
-          if [ -n "$(git status --porcelain assets/telemetry-stats.svg)" ]; then
+          if [ -n "$(git status --porcelain assets/telemetry-stats.svg assets/terminal.svg README.md)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/telemetry-stats.svg
-            git commit -m "chore: update mission telemetry stats [skip ci]"
+            git add assets/telemetry-stats.svg assets/terminal.svg README.md
+            git commit -m "chore: auto-sync profile telemetry & intro details [skip ci]"
             git pull --rebase
             git push
           else

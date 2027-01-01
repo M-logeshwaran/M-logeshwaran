@@ -1,19 +1,27 @@
 #!/usr/bin/env python3
-"""Generate Frontier Mission Control telemetry-stats.svg from real GitHub data.
+"""Auto-update profile intro details from live GitHub data.
 
-Runs inside GitHub Actions with GITHUB_TOKEN (zero third-party dependencies).
-Also supports --input-json for offline testing or local snapshot generation.
+Updates:
+- assets/telemetry-stats.svg (stats, top languages, latest pushed repo)
+- assets/terminal.svg (live LEET_CODE solved count)
+- README.md (live LEET_CODE count between HTML comment markers)
+
+Runs on daily cron, manual workflow_dispatch, and pushes to main (with [skip ci]).
+Zero third-party Python dependencies.
 """
 import argparse
 import datetime
 import html
 import json
 import os
+import re
 import sys
 import urllib.request
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "M-logeshwaran")
-OUT_PATH = os.environ.get("OUT_PATH", "assets/telemetry-stats.svg")
+DEFAULT_SVG_OUT = "assets/telemetry-stats.svg"
+DEFAULT_TERMINAL = "assets/terminal.svg"
+DEFAULT_README = "README.md"
 
 LANG_COLORS = {
     "Python": "#f8d847",
@@ -65,15 +73,36 @@ def fetch_live_data(token: str) -> dict:
     stars = 0
     forks = 0
     public_count = 0
+    latest_repo = None
+    latest_push = ""
+
     for r in repos:
         if r.get("fork"):
             continue
         public_count += 1
         stars += int(r.get("stargazers_count", 0))
         forks += int(r.get("forks_count", 0))
+        if r["name"].lower() != USERNAME.lower():
+            pushed = r.get("pushed_at") or ""
+            if pushed > latest_push:
+                latest_push = pushed
+                latest_repo = r["name"]
         langs = gh_rest(f"repos/{USERNAME}/{r['name']}/languages", token)
         for lang, b in langs.items():
             lang_bytes[lang] = lang_bytes.get(lang, 0) + int(b)
+
+    # Fetch live LEET_CODE .cpp count
+    leetcode_count = 75
+    try:
+        lc_tree = gh_rest(f"repos/{USERNAME}/LEET_CODE/git/trees/main?recursive=1", token)
+        cpp_files = [
+            x["path"] for x in lc_tree.get("tree", [])
+            if x.get("type") == "blob" and x["path"].startswith("CODES/") and x["path"].endswith(".cpp")
+        ]
+        if cpp_files:
+            leetcode_count = len(cpp_files)
+    except Exception:
+        pass
 
     query = """
     query($login: String!) {
@@ -83,7 +112,6 @@ def fetch_live_data(token: str) -> dict:
           totalCommitContributions
           totalPullRequestContributions
           totalIssueContributions
-          restrictedContributionsCount
           contributionCalendar { totalContributions }
         }
       }
@@ -103,6 +131,9 @@ def fetch_live_data(token: str) -> dict:
         "prs": int(cc["totalPullRequestContributions"]),
         "issues": int(cc["totalIssueContributions"]),
         "lang_bytes": lang_bytes,
+        "leetcode_count": leetcode_count,
+        "latest_repo": latest_repo or "N/A",
+        "latest_push": latest_push[:10] if latest_push else "N/A",
     }
 
 
@@ -112,7 +143,6 @@ def render_svg(data: dict) -> str:
     total_b = sum(lang_bytes.values()) or 1
     top_langs = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)[:6]
 
-    # Build stacked bar segments (width 390px)
     bar_x = 0.0
     bar_w = 390.0
     bar_rects = []
@@ -123,9 +153,7 @@ def render_svg(data: dict) -> str:
         if idx == len(top_langs) - 1:
             seg_w = max(2.0, bar_w - bar_x)
         color = LANG_COLORS.get(lang, "#9c89b3")
-        bar_rects.append(
-            f'<rect x="{bar_x:.1f}" y="0" width="{seg_w:.1f}" height="12" fill="{color}"/>'
-        )
+        bar_rects.append(f'<rect x="{bar_x:.1f}" y="0" width="{seg_w:.1f}" height="12" fill="{color}"/>')
         bar_x += seg_w
 
         col = idx % 2
@@ -142,8 +170,10 @@ def render_svg(data: dict) -> str:
 
     bar_svg = "\n        ".join(bar_rects)
     legend_svg = "\n      ".join(legend_items)
+    latest_repo = html.escape(data.get("latest_repo", "N/A"))
+    latest_push = html.escape(data.get("latest_push", "N/A"))
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 218" width="920" height="218" role="img" aria-label="GitHub telemetry stats and top languages for {html.escape(data['username'])}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 242" width="920" height="242" role="img" aria-label="GitHub telemetry stats, top languages, and latest repo activity for {html.escape(data['username'])}">
   <defs>
     <linearGradient id="tmBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#141321"/>
@@ -153,15 +183,13 @@ def render_svg(data: dict) -> str:
       <rect x="0" y="0" width="390" height="12" rx="6"/>
     </clipPath>
   </defs>
-  <rect x="1" y="1" width="918" height="216" rx="14" fill="url(#tmBg)" stroke="#472855" stroke-width="1.5"/>
+  <rect x="1" y="1" width="918" height="240" rx="14" fill="url(#tmBg)" stroke="#472855" stroke-width="1.5"/>
 
-  <!-- Header -->
   <text x="30" y="34" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#f8d847">Mission Telemetry  ·  {html.escape(data['username'])}</text>
-  <text x="890" y="34" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#9c89b3">Updated {now_utc}</text>
+  <text x="890" y="34" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#9c89b3">Auto-synced {now_utc}</text>
   <line x1="30" y1="48" x2="890" y2="48" stroke="#342047" stroke-width="1"/>
 
-  <!-- Left stats grid -->
-  <g transform="translate(30, 74)" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <g transform="translate(30, 68)" font-family="ui-monospace, Menlo, Consolas, monospace">
     <g>
       <rect x="0" y="0" width="204" height="54" rx="9" fill="#1b152d" stroke="#3b2550"/>
       <text x="14" y="21" font-size="10.5" fill="#b9a8c9">PUBLIC REPOS</text>
@@ -184,11 +212,9 @@ def render_svg(data: dict) -> str:
     </g>
   </g>
 
-  <!-- Vertical separator -->
-  <line x1="478" y1="68" x2="478" y2="194" stroke="#342047" stroke-width="1"/>
+  <line x1="478" y1="66" x2="478" y2="188" stroke="#342047" stroke-width="1"/>
 
-  <!-- Right languages breakdown -->
-  <g transform="translate(500, 74)">
+  <g transform="translate(500, 68)">
     <text x="0" y="14" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#fff7fb">Top Languages (by repo bytes)</text>
     <g transform="translate(0, 28)">
       <rect x="0" y="0" width="390" height="12" rx="6" fill="#2a1f3d"/>
@@ -200,14 +226,46 @@ def render_svg(data: dict) -> str:
       {legend_svg}
     </g>
   </g>
+
+  <!-- Latest activity footer bar -->
+  <rect x="30" y="202" width="860" height="24" rx="6" fill="#19132a" stroke="#342047"/>
+  <circle cx="44" cy="214" r="3.5" fill="#34d399"/>
+  <text x="56" y="218" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.8" fill="#d9c6e0">LATEST PUSH: <tspan fill="#f8d847">{latest_repo}</tspan> ({latest_push})   ·   LEET_CODE: <tspan fill="#fe428e">{data.get('leetcode_count', 75)} C++ solved</tspan></text>
 </svg>
 '''
+
+
+def update_synced_text(data: dict, terminal_path: str, readme_path: str):
+    lc = int(data.get("leetcode_count", 75))
+    if os.path.exists(terminal_path):
+        t = open(terminal_path, "r", encoding="utf-8").read()
+        nt = re.sub(
+            r"DSA in C\+\+ \(\d+\+? solved in LEET_CODE\)",
+            f"DSA in C++ ({lc} solved in LEET_CODE)",
+            t,
+        )
+        if nt != t:
+            open(terminal_path, "w", encoding="utf-8", newline="\n").write(nt)
+            print(f"Updated {terminal_path} -> {lc} LEET_CODE solved")
+
+    if os.path.exists(readme_path):
+        r = open(readme_path, "r", encoding="utf-8").read()
+        nr = re.sub(
+            r"(<!-- LEETCODE_COUNT_START -->).*?(<!-- LEETCODE_COUNT_END -->)",
+            rf"\g<1>{lc}\g<2>",
+            r,
+        )
+        if nr != r:
+            open(readme_path, "w", encoding="utf-8", newline="\n").write(nr)
+            print(f"Updated {readme_path} -> {lc} LEET_CODE solved")
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--input-json", help="Path to pre-fetched JSON snapshot")
-    parser.add_argument("--out", default=OUT_PATH)
+    parser.add_argument("--out", default=DEFAULT_SVG_OUT)
+    parser.add_argument("--terminal", default=DEFAULT_TERMINAL)
+    parser.add_argument("--readme", default=DEFAULT_README)
     args = parser.parse_args()
 
     if args.input_json:
@@ -225,6 +283,7 @@ def main():
     with open(args.out, "w", encoding="utf-8", newline="\n") as f:
         f.write(svg)
     print(f"Wrote {args.out} ({len(svg)} bytes)")
+    update_synced_text(data, args.terminal, args.readme)
 
 
 if __name__ == "__main__":
