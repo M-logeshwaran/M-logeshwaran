@@ -24,33 +24,25 @@
 <img src="./assets/current-missions.svg" alt="Current Missions HUD: DSA in C++ (auto-synced solved count), Robotics with Team Ad Astra, AI Tools and Vision, and Fun Projects with AI Coding Agents" width="100%" />
 </div>
 
-<img src="./assets/divider.svg" alt="Animated rover crossing the frontier ridge" width="100%" />
+<img src="./assets/divider-rider.svg" alt="Animated lone rider on a galloping horse crossing the frontier ridge" width="100%" />
 
 <div align="center">
 
 ## 🛠 Skills & Stack
 
-<a href="./assets/skills-languages.svg">
-  <img src="./assets/skills-languages.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML5, CSS3, Bash, CMake, MySQL" width="100%" />
-</a>
+<img src="./assets/skills-languages.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML5, CSS3, Bash, CMake, MySQL" width="100%" />
 
 <br/><br/>
 
-<a href="./assets/skills-robotics.svg">
-  <img src="./assets/skills-robotics.svg" alt="Robotics and Embedded: ROS 2, Arduino, STM32, ESP32-CAM, Nav2 / SLAM, LoRa / UDP" width="100%" />
-</a>
+<img src="./assets/skills-robotics.svg" alt="Robotics and Embedded: ROS 2, Arduino, STM32, ESP32-CAM, Nav2 / SLAM, LoRa / UDP" width="100%" />
 
 <br/><br/>
 
-<a href="./assets/skills-ai-agents.svg">
-  <img src="./assets/skills-ai-agents.svg" alt="AI, Vision and Coding Agents: OpenCV, TensorFlow, scikit-learn, YOLO v8/11, Ollama, Codex, Claude Code, Antigravity, Open Models" width="100%" />
-</a>
+<img src="./assets/skills-ai-agents.svg" alt="AI, Vision and Coding Agents: OpenCV, TensorFlow, scikit-learn, YOLO v8/11, Ollama, Codex, Claude Code, Antigravity, Open Models" width="100%" />
 
 <br/><br/>
 
-<a href="./assets/skills-platforms.svg">
-  <img src="./assets/skills-platforms.svg" alt="Platforms and Dev Tools: Git, GitHub, VS Code, Jupyter, Anaconda, Windows, Ubuntu Linux, React, Vite, Tauri v2, PyQt5, SQLite, GitHub Actions" width="100%" />
-</a>
+<img src="./assets/skills-platforms.svg" alt="Platforms and Dev Tools: Git, GitHub, VS Code, Jupyter, Anaconda, Windows, Ubuntu Linux, React, Vite, Tauri v2, PyQt5, SQLite, GitHub Actions" width="100%" />
 
 </div>
 
@@ -89,7 +81,7 @@
   </tr>
 </table>
 
-<img src="./assets/divider.svg" alt="Animated rover crossing the frontier ridge" width="100%" />
+<img src="./assets/divider-rider.svg" alt="Animated lone rider on a galloping horse crossing the frontier ridge" width="100%" />
 
 ## 📡 Telemetry
 
