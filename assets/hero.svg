@@ -331,14 +331,14 @@
       <circle cx="17" cy="14" r="4" fill="#f8d847">
         <animate attributeName="opacity" values="0.35;1;0.35" dur="2.8s" repeatCount="indefinite"/>
       </circle>
-      <text x="30" y="18.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#f4edf7" letter-spacing="1.4">TEAM AD ASTRA  ·  ROVER</text>
+      <text x="30" y="18.5" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" font-weight="600" fill="#f4edf7" letter-spacing="1.4">TEAM AD ASTRA  ·  ROVER</text>
 
-      <text x="0" y="96" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="56" font-weight="800" fill="url(#nameShine)" letter-spacing="-0.5">M Logeshwaran</text>
+      <text x="0" y="96" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="url(#nameShine)" letter-spacing="-0.5">M Logeshwaran</text>
 
       <g transform="translate(0, 114)">
         <rect x="0" y="0" width="96" height="26" rx="6" fill="#fe428e" fill-opacity="0.24" stroke="#fe428e" stroke-opacity="0.85"/>
-        <text x="48" y="17.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#f8d847" letter-spacing="2">LOKI</text>
-        <text x="112" y="17.5" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" fill="#e9d8ee">CSE Student  ·  Sri Sairam Engineering College</text>
+        <text x="48" y="17.5" text-anchor="middle" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="12.5" font-weight="700" fill="#f8d847" letter-spacing="2">LOKI</text>
+        <text x="112" y="17.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="15.5" fill="#e9d8ee">CSE Student  ·  Sri Sairam Engineering College</text>
       </g>
 
       <rect x="0" y="160" width="220" height="3" rx="1.5" fill="#3a234d"/>
@@ -346,12 +346,12 @@
         <animate attributeName="x" values="0;128;0" dur="5.2s" repeatCount="indefinite"/>
       </rect>
 
-      <text x="0" y="196" font-family="Georgia, ui-serif, serif" font-style="italic" font-size="19.5" fill="#fdf1dc">"Not the best yet. Just better than yesterday,</text>
-      <text x="0" y="222" font-family="Georgia, ui-serif, serif" font-style="italic" font-size="19.5" fill="#f8d847">on my own terms."</text>
+      <text x="0" y="196" font-family="Georgia, serif" font-style="italic" font-size="18.5" fill="#fdf1dc">"Not the best yet. Just better than yesterday,</text>
+      <text x="0" y="222" font-family="Georgia, serif" font-style="italic" font-size="18.5" fill="#f8d847">on my own terms."</text>
     </g>
 
     <!-- Bottom Mission Control strip -->
-    <g transform="translate(56, 382)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#d9c6e0">
+    <g transform="translate(56, 382)" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#d9c6e0">
       <text x="0" y="14"><tspan fill="#fe428e">FOCUS</tspan>  Robotics (Embedded + Software)  ·  AI  ·  System Design  ·  DSA in C++</text>
       <text x="1168" y="14" text-anchor="end" fill="#f8d847" opacity="0.9">SECTOR // FRONTIER-01</text>
     </g>

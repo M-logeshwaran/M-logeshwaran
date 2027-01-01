@@ -185,11 +185,11 @@ def render_svg(data: dict) -> str:
   </defs>
   <rect x="1" y="1" width="918" height="240" rx="14" fill="url(#tmBg)" stroke="#472855" stroke-width="1.5"/>
 
-  <text x="30" y="34" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#f8d847">Mission Telemetry  ·  {html.escape(data['username'])}</text>
-  <text x="890" y="34" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#9c89b3">Auto-synced {now_utc}</text>
+  <text x="30" y="34" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#f8d847">Mission Telemetry  ·  {html.escape(data['username'])}</text>
+  <text x="890" y="34" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#9c89b3">Auto-synced {now_utc}</text>
   <line x1="30" y1="48" x2="890" y2="48" stroke="#342047" stroke-width="1"/>
 
-  <g transform="translate(30, 68)" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <g transform="translate(30, 68)" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace">
     <g>
       <rect x="0" y="0" width="204" height="54" rx="9" fill="#1b152d" stroke="#3b2550"/>
       <text x="14" y="21" font-size="10.5" fill="#b9a8c9">PUBLIC REPOS</text>
@@ -215,7 +215,7 @@ def render_svg(data: dict) -> str:
   <line x1="478" y1="66" x2="478" y2="188" stroke="#342047" stroke-width="1"/>
 
   <g transform="translate(500, 68)">
-    <text x="0" y="14" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#fff7fb">Top Languages (by repo bytes)</text>
+    <text x="0" y="14" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#fff7fb">Top Languages (by repo bytes)</text>
     <g transform="translate(0, 28)">
       <rect x="0" y="0" width="390" height="12" rx="6" fill="#2a1f3d"/>
       <g clip-path="url(#langBarClip)">
@@ -230,7 +230,7 @@ def render_svg(data: dict) -> str:
   <!-- Latest activity footer bar -->
   <rect x="30" y="202" width="860" height="24" rx="6" fill="#19132a" stroke="#342047"/>
   <circle cx="44" cy="214" r="3.5" fill="#34d399"/>
-  <text x="56" y="218" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.8" fill="#d9c6e0">LATEST PUSH: <tspan fill="#f8d847">{latest_repo}</tspan> ({latest_push})   ·   LEET_CODE: <tspan fill="#fe428e">{data.get('leetcode_count', 75)} C++ solved</tspan></text>
+  <text x="56" y="218" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.8" fill="#d9c6e0">LATEST PUSH: <tspan fill="#f8d847">{latest_repo}</tspan> ({latest_push})   ·   LEET_CODE: <tspan fill="#fe428e">{data.get('leetcode_count', 75)} C++ solved</tspan></text>
 </svg>
 '''
 

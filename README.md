@@ -30,8 +30,6 @@
 
 ## 🛠 Skills & Stack
 
-*Real brand icons with per-icon colored glow — click any deck to open full interactive hover pop-up.*
-
 <a href="./assets/skills-languages.svg">
   <img src="./assets/skills-languages.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML5, CSS3, Bash, CMake, MySQL" width="100%" />
 </a>

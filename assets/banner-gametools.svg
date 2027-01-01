@@ -34,12 +34,12 @@
   <g transform="translate(116, 48)">
     <rect width="184" height="22" rx="11" fill="#fe428e" fill-opacity="0.2" stroke="#fe428e" stroke-opacity="0.65"/>
     <circle cx="12" cy="11" r="3" fill="#fe428e"/>
-    <text x="22" y="15" font-family="ui-monospace, Menlo, monospace" font-size="9.8" font-weight="700" fill="#f9a8d4">WINDOWS · DESKTOP APPS</text>
+    <text x="22" y="15" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="9.8" font-weight="700" fill="#f9a8d4">WINDOWS · DESKTOP APPS</text>
   </g>
-  <text x="24" y="132" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#fdf4ff">WINDOWS_GAME_TOOLS</text>
-  <text x="24" y="156" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#e9d5ff">GameFun (8-store controller launcher &amp; tuning) +</text>
-  <text x="24" y="174" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#e9d5ff">NexusInput (DirectInput → Xbox 360 bridge).</text>
+  <text x="24" y="132" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#fdf4ff">WINDOWS_GAME_TOOLS</text>
+  <text x="24" y="156" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="12" fill="#e9d5ff">GameFun (8-store controller launcher &amp; tuning) +</text>
+  <text x="24" y="174" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="12" fill="#e9d5ff">NexusInput (DirectInput → Xbox 360 bridge).</text>
   <line x1="24" y1="191" x2="456" y2="191" stroke="#4d2666" stroke-width="1"/>
-  <text x="24" y="213" font-family="ui-monospace, Menlo, monospace" font-size="10.8" fill="#c4b5fd"><tspan fill="#fe428e">Tauri v2</tspan> · Rust · React · TS · SQLite · PyQt5</text>
-  <text x="456" y="213" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#fe428e">OPEN →</text>
+  <text x="24" y="213" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.8" fill="#c4b5fd"><tspan fill="#fe428e">Tauri v2</tspan> · Rust · React · TS · SQLite · PyQt5</text>
+  <text x="456" y="213" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#fe428e">OPEN →</text>
 </svg>

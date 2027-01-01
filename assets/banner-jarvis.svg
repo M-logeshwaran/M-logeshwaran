@@ -31,12 +31,12 @@
   <g transform="translate(116, 48)">
     <rect width="170" height="22" rx="11" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee" stroke-opacity="0.62"/>
     <circle cx="12" cy="11" r="3" fill="#22d3ee"/>
-    <text x="22" y="15" font-family="ui-monospace, Menlo, monospace" font-size="9.8" font-weight="700" fill="#67e8f9">LINUX · OLLAMA LOCAL</text>
+    <text x="22" y="15" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="9.8" font-weight="700" fill="#67e8f9">LINUX · OLLAMA LOCAL</text>
   </g>
-  <text x="24" y="132" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#f0f9ff">PROJECT_JARVIS_</text>
-  <text x="24" y="156" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#cbd5e1">Terminal &amp; voice AI assistant using local Ollama LLMs,</text>
-  <text x="24" y="174" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#cbd5e1">approval-gated commands &amp; online voice/web I/O.</text>
+  <text x="24" y="132" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#f0f9ff">PROJECT_JARVIS_</text>
+  <text x="24" y="156" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="12" fill="#cbd5e1">Terminal &amp; voice AI assistant using local Ollama LLMs,</text>
+  <text x="24" y="174" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="12" fill="#cbd5e1">approval-gated commands &amp; online voice/web I/O.</text>
   <line x1="24" y1="191" x2="456" y2="191" stroke="#1e405e" stroke-width="1"/>
-  <text x="24" y="213" font-family="ui-monospace, Menlo, monospace" font-size="10.8" fill="#94a3b8"><tspan fill="#22d3ee">Python</tspan> · Ollama · SpeechRec · edge-tts · Tkinter</text>
-  <text x="456" y="213" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#22d3ee">OPEN →</text>
+  <text x="24" y="213" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.8" fill="#94a3b8"><tspan fill="#22d3ee">Python</tspan> · Ollama · SpeechRec · edge-tts · Tkinter</text>
+  <text x="456" y="213" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#22d3ee">OPEN →</text>
 </svg>

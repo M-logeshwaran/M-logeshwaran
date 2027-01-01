@@ -39,12 +39,12 @@
   <g transform="translate(116, 48)">
     <rect width="176" height="22" rx="11" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-opacity="0.6"/>
     <circle cx="12" cy="11" r="3" fill="#f8d847"/>
-    <text x="22" y="15" font-family="ui-monospace, Menlo, monospace" font-size="9.8" font-weight="700" fill="#fde047">PROTOTYPE · SIMULATED</text>
+    <text x="22" y="15" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="9.8" font-weight="700" fill="#fde047">PROTOTYPE · SIMULATED</text>
   </g>
-  <text x="24" y="132" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#fff9ef">MINING_MONITOR_ROVER</text>
-  <text x="24" y="156" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#e8dcc8">6-wheel underground mine safety rover on ROS 2 Jazzy,</text>
-  <text x="24" y="174" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#e8dcc8">base station (:8080) &amp; LoRa/UDP telemetry.</text>
+  <text x="24" y="132" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#fff9ef">MINING_MONITOR_ROVER</text>
+  <text x="24" y="156" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="12" fill="#e8dcc8">6-wheel underground mine safety rover on ROS 2 Jazzy,</text>
+  <text x="24" y="174" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="12" fill="#e8dcc8">base station (:8080) &amp; LoRa/UDP telemetry.</text>
   <line x1="24" y1="191" x2="456" y2="191" stroke="#5b3a1f" stroke-width="1"/>
-  <text x="24" y="213" font-family="ui-monospace, Menlo, monospace" font-size="10.8" fill="#d6c2a5"><tspan fill="#f8d847">ROS 2</tspan> · Python · C++ · STM32 · Arduino · Nav2</text>
-  <text x="456" y="213" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#f8d847">OPEN →</text>
+  <text x="24" y="213" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.8" fill="#d6c2a5"><tspan fill="#f8d847">ROS 2</tspan> · Python · C++ · STM32 · Arduino · Nav2</text>
+  <text x="456" y="213" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11" font-weight="700" fill="#f8d847">OPEN →</text>
 </svg>

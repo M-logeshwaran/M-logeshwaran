@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 326" width="920" height="326" role="img" aria-label="Mission log terminal card introducing M Logeshwaran (LOKI), Sri Sairam Engineering College, Team Ad Astra, and core engineering focus">
   <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; }
+    .mono { font-family: 'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace; font-size: 14px; }
     .reveal { opacity: 0; animation: showLine 18s infinite ease-out; }
     .l1 { animation-delay: 0.2s; }
     .l2 { animation-delay: 1.0s; }
@@ -35,7 +35,7 @@
     <text y="29" class="reveal l2"><tspan fill="#fe428e">[BASE]</tspan>   <tspan fill="#f4edf7">college     :</tspan> <tspan fill="#e5d7ec">CSE Student, Sri Sairam Engineering College</tspan></text>
     <text y="58" class="reveal l3"><tspan fill="#fe428e">[CREW]</tspan>   <tspan fill="#f4edf7">role        :</tspan> <tspan fill="#e5d7ec">Software Engineer, Team Ad Astra (rover team)</tspan></text>
     <text y="87" class="reveal l4"><tspan fill="#fe428e">[CORE]</tspan>   <tspan fill="#f4edf7">focus       :</tspan> <tspan fill="#ff9bb4">Robotics (embedded + software) · AI · System Design</tspan></text>
-    <text y="116" class="reveal l5"><tspan fill="#fe428e">[DRILL]</tspan>  <tspan fill="#f4edf7">daily_grind :</tspan> <tspan fill="#f8d847">DSA in C++ (75 solved in LEET_CODE)</tspan></text>
+    <text y="116" class="reveal l5"><tspan fill="#fe428e">[DRILL]</tspan>  <tspan fill="#f4edf7">daily_grind :</tspan> <tspan fill="#f8d847">DSA in C++ (75+ solved in LEET_CODE)</tspan></text>
     <text y="145" class="reveal l6"><tspan fill="#fe428e">[BUILD]</tspan>  <tspan fill="#f4edf7">philosophy  :</tspan> <tspan fill="#e5d7ec">Prototype honestly. Document clearly. Ship &amp; iterate.</tspan></text>
     <text y="174" class="reveal l7"><tspan fill="#fe428e">[LOG]</tspan>    <tspan fill="#f4edf7">motto       :</tspan> <tspan fill="#f8d847">"Not the best yet. Just better than yesterday."</tspan></text>
     <text y="210" class="reveal l8"><tspan fill="#a864b8">loki@ad-astra:~$</tspan> <tspan fill="#f4edf7">status --ready</tspan> <tspan fill="#f8d847" class="blink">█</tspan></text>

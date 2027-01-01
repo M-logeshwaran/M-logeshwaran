@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 242" width="920" height="242" role="img" aria-label="GitHub telemetry stats, top languages, and latest repo activity for M-logeshwaran">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 218" width="920" height="218" role="img" aria-label="GitHub telemetry stats and top languages for M-logeshwaran">
   <defs>
     <linearGradient id="tmBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#141321"/>
@@ -8,17 +8,19 @@
       <rect x="0" y="0" width="390" height="12" rx="6"/>
     </clipPath>
   </defs>
-  <rect x="1" y="1" width="918" height="240" rx="14" fill="url(#tmBg)" stroke="#472855" stroke-width="1.5"/>
+  <rect x="1" y="1" width="918" height="216" rx="14" fill="url(#tmBg)" stroke="#472855" stroke-width="1.5"/>
 
-  <text x="30" y="34" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#f8d847">Mission Telemetry  ·  M-logeshwaran</text>
-  <text x="890" y="34" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.5" fill="#9c89b3">Auto-synced 2027-01-01 13:26 UTC</text>
+  <!-- Header -->
+  <text x="30" y="34" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" fill="#f8d847">Mission Telemetry  ·  M-logeshwaran</text>
+  <text x="890" y="34" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#9c89b3">Updated 2027-01-01 12:09 UTC</text>
   <line x1="30" y1="48" x2="890" y2="48" stroke="#342047" stroke-width="1"/>
 
-  <g transform="translate(30, 68)" font-family="ui-monospace, Menlo, Consolas, monospace">
+  <!-- Left stats grid -->
+  <g transform="translate(30, 74)" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace">
     <g>
       <rect x="0" y="0" width="204" height="54" rx="9" fill="#1b152d" stroke="#3b2550"/>
       <text x="14" y="21" font-size="10.5" fill="#b9a8c9">PUBLIC REPOS</text>
-      <text x="14" y="43" font-size="21" font-weight="700" fill="#fe428e">10</text>
+      <text x="14" y="43" font-size="21" font-weight="700" fill="#fe428e">9</text>
     </g>
     <g transform="translate(216, 0)">
       <rect x="0" y="0" width="204" height="54" rx="9" fill="#1b152d" stroke="#3b2550"/>
@@ -28,42 +30,39 @@
     <g transform="translate(0, 66)">
       <rect x="0" y="0" width="204" height="54" rx="9" fill="#1b152d" stroke="#3b2550"/>
       <text x="14" y="21" font-size="10.5" fill="#b9a8c9">CONTRIBUTIONS (1Y)</text>
-      <text x="14" y="43" font-size="21" font-weight="700" fill="#f4edf7">213</text>
+      <text x="14" y="43" font-size="21" font-weight="700" fill="#f4edf7">205</text>
     </g>
     <g transform="translate(216, 66)">
       <rect x="0" y="0" width="204" height="54" rx="9" fill="#1b152d" stroke="#3b2550"/>
       <text x="14" y="21" font-size="10.5" fill="#b9a8c9">COMMITS / PRS</text>
-      <text x="14" y="43" font-size="21" font-weight="700" fill="#ff9bb4">190 <tspan font-size="13" fill="#b9a8c9">/ 16</tspan></text>
+      <text x="14" y="43" font-size="21" font-weight="700" fill="#ff9bb4">183 <tspan font-size="13" fill="#b9a8c9">/ 16</tspan></text>
     </g>
   </g>
 
-  <line x1="478" y1="66" x2="478" y2="188" stroke="#342047" stroke-width="1"/>
+  <!-- Vertical separator -->
+  <line x1="478" y1="68" x2="478" y2="194" stroke="#342047" stroke-width="1"/>
 
-  <g transform="translate(500, 68)">
-    <text x="0" y="14" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#fff7fb">Top Languages (by repo bytes)</text>
+  <!-- Right languages breakdown -->
+  <g transform="translate(500, 74)">
+    <text x="0" y="14" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="13.5" font-weight="700" fill="#fff7fb">Top Languages (by repo bytes)</text>
     <g transform="translate(0, 28)">
       <rect x="0" y="0" width="390" height="12" rx="6" fill="#2a1f3d"/>
       <g clip-path="url(#langBarClip)">
-        <rect x="0.0" y="0" width="177.9" height="12" fill="#f8d847"/>
-        <rect x="177.9" y="0" width="60.7" height="12" fill="#38bdf8"/>
-        <rect x="238.6" y="0" width="39.8" height="12" fill="#fb7185"/>
-        <rect x="278.4" y="0" width="38.7" height="12" fill="#fe428e"/>
-        <rect x="317.1" y="0" width="34.8" height="12" fill="#ff7a59"/>
-        <rect x="351.9" y="0" width="38.1" height="12" fill="#c084fc"/>
+        <rect x="0.0" y="0" width="177.2" height="12" fill="#f8d847"/>
+        <rect x="177.2" y="0" width="60.9" height="12" fill="#38bdf8"/>
+        <rect x="238.1" y="0" width="39.9" height="12" fill="#fb7185"/>
+        <rect x="278.0" y="0" width="38.9" height="12" fill="#fe428e"/>
+        <rect x="316.8" y="0" width="34.9" height="12" fill="#ff7a59"/>
+        <rect x="351.7" y="0" width="38.3" height="12" fill="#c084fc"/>
       </g>
     </g>
     <g transform="translate(0, 68)">
-      <g transform="translate(0, 0)"><circle cx="5" cy="-4" r="4.5" fill="#f8d847"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">Python</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">45.6%</text></g>
-      <g transform="translate(198, 0)"><circle cx="5" cy="-4" r="4.5" fill="#38bdf8"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">TypeScript</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">15.6%</text></g>
-      <g transform="translate(0, 24)"><circle cx="5" cy="-4" r="4.5" fill="#fb7185"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">HTML</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">10.2%</text></g>
-      <g transform="translate(198, 24)"><circle cx="5" cy="-4" r="4.5" fill="#fe428e"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">C++</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">9.9%</text></g>
-      <g transform="translate(0, 48)"><circle cx="5" cy="-4" r="4.5" fill="#ff7a59"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">Rust</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">8.9%</text></g>
-      <g transform="translate(198, 48)"><circle cx="5" cy="-4" r="4.5" fill="#c084fc"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">CSS</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">4.6%</text></g>
+      <g transform="translate(0, 0)"><circle cx="5" cy="-4" r="4.5" fill="#f8d847"/><text x="16" y="0" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#f4edf7">Python</text><text x="176" y="0" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#b9a8c9">45.4%</text></g>
+      <g transform="translate(198, 0)"><circle cx="5" cy="-4" r="4.5" fill="#38bdf8"/><text x="16" y="0" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#f4edf7">TypeScript</text><text x="176" y="0" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#b9a8c9">15.6%</text></g>
+      <g transform="translate(0, 24)"><circle cx="5" cy="-4" r="4.5" fill="#fb7185"/><text x="16" y="0" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#f4edf7">HTML</text><text x="176" y="0" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#b9a8c9">10.2%</text></g>
+      <g transform="translate(198, 24)"><circle cx="5" cy="-4" r="4.5" fill="#fe428e"/><text x="16" y="0" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#f4edf7">C++</text><text x="176" y="0" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#b9a8c9">10.0%</text></g>
+      <g transform="translate(0, 48)"><circle cx="5" cy="-4" r="4.5" fill="#ff7a59"/><text x="16" y="0" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#f4edf7">Rust</text><text x="176" y="0" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#b9a8c9">8.9%</text></g>
+      <g transform="translate(198, 48)"><circle cx="5" cy="-4" r="4.5" fill="#c084fc"/><text x="16" y="0" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#f4edf7">CSS</text><text x="176" y="0" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="11.5" fill="#b9a8c9">4.6%</text></g>
     </g>
   </g>
-
-  <!-- Latest activity footer bar -->
-  <rect x="30" y="202" width="860" height="24" rx="6" fill="#19132a" stroke="#342047"/>
-  <circle cx="44" cy="214" r="3.5" fill="#34d399"/>
-  <text x="56" y="218" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.8" fill="#d9c6e0">LATEST PUSH: <tspan fill="#f8d847">C_WORK</tspan> (2027-01-01)   ·   LEET_CODE: <tspan fill="#fe428e">75 C++ solved</tspan></text>
 </svg>

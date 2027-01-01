@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 58" width="920" height="58" role="img" aria-label="Typing line: Robotics, AI, System Design, Software Engineering">
   <style>
-    .line { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 20px; font-weight: 700; }
+    .line { font-family: 'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace; font-size: 20px; font-weight: 700; }
     .t1 { opacity: 0; animation: cycle 16s infinite ease-in-out 0s; }
     .t2 { opacity: 0; animation: cycle 16s infinite ease-in-out 4s; }
     .t3 { opacity: 0; animation: cycle 16s infinite ease-in-out 8s; }
