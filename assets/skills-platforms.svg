@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 278" width="980" height="278" role="img" aria-label="Platforms &amp; Dev Tools: Git, GitHub, VS Code, Jupyter, Windows, Ubuntu Linux, React, Vite, Tauri, PyQt5, SQLite, GH Actions">
+  <defs>
+    <linearGradient id="bg_Pla" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141321"/>
+      <stop offset="100%" stop-color="#1d1530"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="978" height="276" rx="16" fill="url(#bg_Pla)" stroke="#452754" stroke-width="1.4"/>
+  <text x="490.0" y="31" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#fff7fb">Platforms &amp; Dev Tools</text>
+  <text x="490.0" y="49" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.8" fill="#fe428e">Operating systems, editors, notebooks &amp; app toolchains</text>
+    <g transform="translate(49.0, 68.0)">
+      <title>Git — version control</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" begin="0.00s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#ff7a59" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#ff7a59" fill-opacity="0.16" stroke="#ff7a59" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#ff7a59">GIT</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">Git</text>
+      </g>
+    </g>
+    <g transform="translate(199.0, 68.0)">
+      <title>GitHub — repos &amp; Actions</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.4s" begin="0.35s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#f4edf7" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#f4edf7" fill-opacity="0.16" stroke="#f4edf7" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#f4edf7">GH</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">GitHub</text>
+      </g>
+    </g>
+    <g transform="translate(349.0, 68.0)">
+      <title>Visual Studio Code</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="6.0s" begin="0.70s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#38bdf8">VSC</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">VS Code</text>
+      </g>
+    </g>
+    <g transform="translate(499.0, 68.0)">
+      <title>Jupyter Notebook (via Anaconda)</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" begin="1.05s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#f8d847" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#f8d847" fill-opacity="0.16" stroke="#f8d847" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#f8d847">JPY</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">Jupyter</text>
+      </g>
+    </g>
+    <g transform="translate(649.0, 68.0)">
+      <title>Windows 10/11</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.4s" begin="1.40s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#60a5fa" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#60a5fa" fill-opacity="0.16" stroke="#60a5fa" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#60a5fa">WIN</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">Windows</text>
+      </g>
+    </g>
+    <g transform="translate(799.0, 68.0)">
+      <title>Ubuntu Linux (ROS 2 &amp; JARVIS)</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="6.0s" begin="1.75s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#fb923c" fill-opacity="0.16" stroke="#fb923c" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#fb923c">UBU</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">Ubuntu Linux</text>
+      </g>
+    </g>
+    <g transform="translate(49.0, 170.0)">
+      <title>React 18 — GameFun UI</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" begin="2.10s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#38bdf8">RCT</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">React</text>
+      </g>
+    </g>
+    <g transform="translate(199.0, 170.0)">
+      <title>Vite — frontend build tool</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.4s" begin="2.45s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#f8d847" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#f8d847" fill-opacity="0.16" stroke="#f8d847" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#f8d847">VIT</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">Vite</text>
+      </g>
+    </g>
+    <g transform="translate(349.0, 170.0)">
+      <title>Tauri v2 — desktop shell</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="6.0s" begin="2.80s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#fe428e" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#fe428e" fill-opacity="0.16" stroke="#fe428e" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#fe428e">TAU</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">Tauri</text>
+      </g>
+    </g>
+    <g transform="translate(499.0, 170.0)">
+      <title>PyQt5 — NexusInput desktop GUI</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" begin="3.15s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#34d399">QT</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">PyQt5</text>
+      </g>
+    </g>
+    <g transform="translate(649.0, 170.0)">
+      <title>SQLite — GameFun local DB</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.4s" begin="3.50s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#c084fc" fill-opacity="0.16" stroke="#c084fc" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#c084fc">SQ3</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">SQLite</text>
+      </g>
+    </g>
+    <g transform="translate(799.0, 170.0)">
+      <title>GitHub Actions automation</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="6.0s" begin="3.85s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#ff8b9c" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#ff8b9c" fill-opacity="0.16" stroke="#ff8b9c" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#ff8b9c">CI</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">GH Actions</text>
+      </g>
+    </g>
+</svg>

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 278" width="980" height="278" role="img" aria-label="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML, CSS, Bash, CMake, MySQL">
+  <defs>
+    <linearGradient id="bg_Lan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141321"/>
+      <stop offset="100%" stop-color="#1d1530"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="978" height="276" rx="16" fill="url(#bg_Lan)" stroke="#452754" stroke-width="1.4"/>
+  <text x="490.0" y="31" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="16" font-weight="700" fill="#fff7fb">Languages</text>
+  <text x="490.0" y="49" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10.8" fill="#f8d847">Verified across C_WORK, LEET_CODE, PYTHON_WORK, MINING_MONITOR_ROVER &amp; WINDOWS_GAME_TOOLS</text>
+    <g transform="translate(49.0, 68.0)">
+      <title>C++ — DSA (LEET_CODE) &amp; ROS 2</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" begin="0.00s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#fe428e" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#fe428e" fill-opacity="0.16" stroke="#fe428e" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#fe428e">C++</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">C++</text>
+      </g>
+    </g>
+    <g transform="translate(199.0, 68.0)">
+      <title>C — C_WORK &amp; STM32 firmware</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.4s" begin="0.35s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#f8d847" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#f8d847" fill-opacity="0.16" stroke="#f8d847" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#f8d847">C</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">C</text>
+      </g>
+    </g>
+    <g transform="translate(349.0, 68.0)">
+      <title>Python — ROS 2, AI, OpenCV, JARVIS</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="6.0s" begin="0.70s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#f8d847" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#f8d847" fill-opacity="0.16" stroke="#f8d847" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#f8d847">PY</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">Python</text>
+      </g>
+    </g>
+    <g transform="translate(499.0, 68.0)">
+      <title>Rust — GameFun Tauri backend</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" begin="1.05s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#ff7a59" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#ff7a59" fill-opacity="0.16" stroke="#ff7a59" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#ff7a59">RS</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">Rust</text>
+      </g>
+    </g>
+    <g transform="translate(649.0, 68.0)">
+      <title>TypeScript — GameFun UI</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.4s" begin="1.40s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#38bdf8">TS</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">TypeScript</text>
+      </g>
+    </g>
+    <g transform="translate(799.0, 68.0)">
+      <title>JavaScript — Rover web dashboard</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="6.0s" begin="1.75s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#fde047" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#fde047" fill-opacity="0.16" stroke="#fde047" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#fde047">JS</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">JavaScript</text>
+      </g>
+    </g>
+    <g transform="translate(124.0, 170.0)">
+      <title>HTML5 — HTML_CSS_WORK &amp; dashboards</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" begin="2.10s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#fb7185" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#fb7185">HT</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">HTML</text>
+      </g>
+    </g>
+    <g transform="translate(274.0, 170.0)">
+      <title>CSS3 — Styling &amp; animations</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.4s" begin="2.45s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#c084fc" fill-opacity="0.16" stroke="#c084fc" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#c084fc">CS</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">CSS</text>
+      </g>
+    </g>
+    <g transform="translate(424.0, 170.0)">
+      <title>Bash / Shell — ROS 2 launch scripts</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="6.0s" begin="2.80s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#34d399">SH</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">Bash</text>
+      </g>
+    </g>
+    <g transform="translate(574.0, 170.0)">
+      <title>CMake — ROS 2 C++ builds</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4.8s" begin="3.15s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#a78bfa">CM</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">CMake</text>
+      </g>
+    </g>
+    <g transform="translate(724.0, 170.0)">
+      <title>MySQL — PYTHON_WORK DBMS &amp; notes</title>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="5.4s" begin="3.50s" repeatCount="indefinite"/>
+        <rect width="132" height="84" rx="12" fill="#1d1730" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.4"/>
+        <circle cx="66.0" cy="31" r="20" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.85" stroke-width="1.5"/>
+        <text x="66.0" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="800" fill="#38bdf8">SQL</text>
+        <text x="66.0" y="69" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="600" fill="#f4edf7">MySQL</text>
+      </g>
+    </g>
+</svg>

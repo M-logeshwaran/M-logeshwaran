@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- 1. HERO -->
-<img src="./assets/hero.svg" alt="Frontier Mission Control sunset banner featuring mesas, stars, drifting dust, an original lone rider, a following rover, and M Logeshwaran (LOKI)" width="100%" />
+<!-- 1. HERO (animated sunset, shooting star, shimmering title, lone rider & rover) -->
+<img src="./assets/hero.svg" alt="Animated Frontier Mission Control sunset banner featuring M Logeshwaran (LOKI), shooting star, rotating orbital rings, lone rider, and rolling rover" width="100%" />
 
 <br/><br/>
 
@@ -22,129 +22,66 @@
 ## 🎯 Current Missions
 
 - **DSA (C++)** — Grinding patterns daily in [`LEET_CODE`](https://github.com/M-logeshwaran/LEET_CODE) (`75` accepted solutions: `50` Easy, `24` Medium, `1` Hard).
-- **Robotics** — Building ROS 2 rover software, sensor fusion, navigation, and embedded firmware with **Team Ad Astra**.
-- **AI Tools** — Exploring local LLM workflows (`Ollama`), computer vision (`OpenCV`, `YOLO`, `Keras`), and voice interfaces.
-- **Self-Made Projects with AI Agents** — Designing, testing, and documenting practical tools end-to-end with agent-assisted workflows.
+- **Robotics** — Building ROS 2 rover software and embedded firmware with **Team Ad Astra**.
+- **AI Tools & Vision** — Exploring computer vision (`OpenCV`, `YOLO`, `Keras`) and local LLM workflows (`Ollama`).
+- **Fun & Self-Made Projects with AI Agents** — Building experiments and side tools using **Codex**, **Claude Code**, **Antigravity**, local **Ollama**, and **open-source models**.
 
 ---
 
-## 🛠 Skill Deck
+<div align="center">
 
-*Grouped strictly from skills verified in my public repositories and active coursework.*
+## 🛠 Skills & Stack
 
-**Languages**
+*Hover any floating tile for details — each icon shows its name right underneath.*
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,py,rust,ts,js,html,css,bash,cmake,mysql&theme=dark" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML, CSS, Bash, CMake, MySQL" />
-</p>
+<img src="./assets/skills-languages.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML, CSS, Bash, CMake, MySQL" width="100%" />
 
-**Robotics**
+<br/><br/>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ros,arduino,linux&theme=dark" alt="Robotics: ROS 2, Arduino, Linux" />
-</p>
+<img src="./assets/skills-robotics.svg" alt="Robotics and Embedded: ROS 2, Arduino, STM32, ESP32-CAM, Nav2 / SLAM, LoRa / UDP" width="100%" />
 
-![STM32](https://img.shields.io/badge/STM32-141321?style=flat-square&logo=stmicroelectronics&logoColor=f8d847)
-![ESP32-CAM](https://img.shields.io/badge/ESP32--CAM-141321?style=flat-square&logo=espressif&logoColor=fe428e)
-![Nav2 & SLAM](https://img.shields.io/badge/Nav2%20%2F%20SLAM%20Toolbox-141321?style=flat-square&logo=ros&logoColor=f8d847)
-![LoRa](https://img.shields.io/badge/LoRa%20%2F%20UDP%20Telemetry-141321?style=flat-square&color=3b2254)
+<br/><br/>
 
-**AI / Vision**
+<img src="./assets/skills-ai-agents.svg" alt="AI, Vision and Coding Agents: OpenCV, TensorFlow, scikit-learn, YOLO v8/11, Ollama, Codex, Claude Code, Antigravity, Open Models" width="100%" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv,tensorflow,sklearn&theme=dark" alt="AI and Vision: OpenCV, TensorFlow, scikit-learn" />
-</p>
+<br/><br/>
 
-![YOLOv8 / YOLO11](https://img.shields.io/badge/YOLOv8%20%2F%20YOLO11-141321?style=flat-square&color=fe428e)
-![Ollama](https://img.shields.io/badge/Ollama%20(Local%20LLMs)-141321?style=flat-square&color=f8d847)
-![Speech & TTS](https://img.shields.io/badge/SpeechRecognition%20%2F%20edge--tts-141321?style=flat-square&color=6d2d5e)
+<img src="./assets/skills-platforms.svg" alt="Platforms and Dev Tools: Git, GitHub, VS Code, Jupyter (Anaconda), Windows, Ubuntu Linux, React, Vite, Tauri, PyQt5, SQLite, GitHub Actions" width="100%" />
 
-**Web / Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,vite,tauri,qt,sqlite,git,githubactions&theme=dark" alt="Web and Tools: React, Vite, Tauri, Qt (PyQt5), SQLite, Git, GitHub Actions" />
-</p>
+</div>
 
 <img src="./assets/divider.svg" alt="Animated rover crossing the frontier ridge" width="100%" />
 
 ## 🚀 Featured Missions
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🚨 <a href="https://github.com/M-logeshwaran/MINING_MONITOR_ROVER">MINING_MONITOR_ROVER</a></h3>
-      <p><strong>Prototype</strong> — Autonomous 6-wheel underground mine monitoring rover split into onboard ROS 2 Jazzy stack, surface base station (<code>:8080</code>), and LoRa/UDP telemetry.<br/>Software-tested and simulated; rollover recovery &amp; motor firmware are not yet hardware-verified or field-certified.</p>
-      <p><strong>Stack:</strong> ROS 2 Jazzy · Python · C++ · C · STM32 · Arduino · ESP32-CAM · Nav2 · LoRa</p>
-      <p><a href="https://github.com/M-logeshwaran/MINING_MONITOR_ROVER">Inspect Repo →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/M-logeshwaran/PROJECT_JARVIS_">PROJECT_JARVIS_</a></h3>
-      <p>Linux terminal &amp; voice AI assistant using local Ollama models (<code>llama3.1</code>, <code>qwen2.5-coder:7b</code>) with approval-gated command execution and persistent JSON memory.<br/>AI models run locally; voice I/O (<code>recognize_google</code>, <code>edge-tts</code>) and web search use online services.</p>
-      <p><strong>Stack:</strong> Python · Ollama · SpeechRecognition · edge-tts · Tkinter</p>
-      <p><a href="https://github.com/M-logeshwaran/PROJECT_JARVIS_">Inspect Repo →</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎮 <a href="https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS">WINDOWS_GAME_TOOLS</a></h3>
-      <p>Two Windows controller-first desktop apps: <strong>GameFun</strong> (8-store launcher, SQLite library, tuning adapters, ETW FPS overlay) and <strong>NexusInput</strong> (DirectInput → Xbox 360 bridge).<br/>GameFun source is <code>v0.3.0</code>; pre-built installer in <code>Direct_Download/</code> is <code>v0.1.0</code>.</p>
-      <p><strong>Stack:</strong> Tauri v2 · Rust · React · TypeScript · SQLite · Python · PyQt5 · ViGEmBus</p>
-      <p><a href="https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS">Inspect Repo →</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🪐 <a href="https://github.com/M-logeshwaran/ROS2_WORK">ROS2_WORK</a></h3>
-      <p>Planetary rover ML &amp; operator tools: blur-filtered dataset capture, rock/soil classifiers (YOLOv8 + MobileNetV2 / EfficientNetV2 + LBP), and a 2D joystick tester.<br/>Includes a ROS 2 subscriber node that builds A4 PDF site analysis reports via PyMuPDF.</p>
-      <p><strong>Stack:</strong> ROS 2 (<code>rclpy</code>) · Python · OpenCV · YOLOv8 · TensorFlow Keras · PyMuPDF · pygame</p>
-      <p><a href="https://github.com/M-logeshwaran/ROS2_WORK">Inspect Repo →</a></p>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🧭 System Design
-
 <div align="center">
-<img src="./assets/skill-map.svg" alt="Telemetry and control pipeline: Sensors to Embedded to ROS 2 to Vision/AI to Dashboard" width="100%" />
+
+<a href="https://github.com/M-logeshwaran/MINING_MONITOR_ROVER">
+  <img src="./assets/banner-rover.svg" alt="MINING_MONITOR_ROVER banner — Prototype autonomous 6-wheel underground mine safety rover" width="100%" />
+</a>
+<p><sub><em>Prototype: software-tested and simulated; rollover recovery &amp; motor firmware are not yet hardware-verified or field-certified.</em></sub></p>
+
+<br/>
+
+<a href="https://github.com/M-logeshwaran/PROJECT_JARVIS_">
+  <img src="./assets/banner-jarvis.svg" alt="PROJECT_JARVIS_ banner — Linux terminal and voice AI assistant powered by local Ollama models" width="100%" />
+</a>
+<p><sub><em>AI models run locally with Ollama; voice I/O (<code>recognize_google</code>, <code>edge-tts</code>) and web search use online services.</em></sub></p>
+
+<br/>
+
+<a href="https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS">
+  <img src="./assets/banner-gametools.svg" alt="WINDOWS_GAME_TOOLS banner — GameFun launcher and NexusInput controller bridge" width="100%" />
+</a>
+<p><sub><em>GameFun source is <code>v0.3.0</code>; pre-built installer in <code>Direct_Download/</code> is <code>v0.1.0</code>.</em></sub></p>
+
+<br/>
+
+<a href="https://github.com/M-logeshwaran/ROS2_WORK">
+  <img src="./assets/banner-ros2.svg" alt="ROS2_WORK banner — Dataset capture, rock and soil ML classifiers, joystick tester and PDF report node" width="100%" />
+</a>
+
 </div>
-
-### Rover Architecture (`MINING_MONITOR_ROVER` — Prototype)
-
-*Mapped directly from the actual `firmware/`, `rover_ws/src/`, and `station_ws/src/` packages.*
-
-```mermaid
-flowchart LR
-    subgraph FW["Firmware / Hardware"]
-        STM["STM32 Encoder\nController"]
-        ARD["Arduino Motor &\nActuator Controllers"]
-        SENS["MQ-4 Gas · DHT22\nIMU · LiDAR · ESP32-CAM"]
-    end
-
-    subgraph ROVER["rover_ws (13 ROS 2 Jazzy pkgs)"]
-        HW["drillpulse_hardware\ndrillpulse_imu / camera / env"]
-        ODOM["drillpulse_odometry\n(EKF fusion)"]
-        NAV["drillpulse_navigation\n(SLAM / Nav2)"]
-        SAFE["drillpulse_safety\ndrillpulse_recovery"]
-        RTXP["drillpulse_transport\n(LoRa / UDP 9001)"]
-        HW --> ODOM --> NAV
-        HW --> SAFE
-        ODOM --> RTXP
-        NAV --> RTXP
-        SAFE --> RTXP
-    end
-
-    subgraph STN["station_ws (5 ROS 2 Jazzy pkgs)"]
-        STXP["drillpulse_transport\n(LoRa / UDP 9002)"]
-        STN_CORE["drillpulse_station\ndrillpulse_report"]
-        DASH["drillpulse_dashboard\n(Web UI :8080)"]
-        STXP --> STN_CORE --> DASH
-    end
-
-    STM --> HW
-    ARD <--> HW
-    SENS --> HW
-    RTXP <-->|"Telemetry & E-Stop"| STXP
-```
 
 <img src="./assets/divider.svg" alt="Animated rover crossing the frontier ridge" width="100%" />
 
@@ -166,12 +103,12 @@ flowchart LR
 
 <div align="center">
 
-<!-- Generated daily by .github/workflows/telemetry.yml (replacement for unavailable github-readme-stats) -->
+<!-- Generated daily by .github/workflows/telemetry.yml -->
 <img src="./assets/telemetry-stats.svg" alt="GitHub mission telemetry stats and top languages by repository bytes for M-logeshwaran" width="100%" />
 
 <br/><br/>
 
-<!-- Live Streak Stats (verified HTTP 200) -->
+<!-- Live Streak Stats -->
 <img src="https://streak-stats.demolab.com/?user=M-logeshwaran&background=141321&border=472855&stroke=342047&ring=fe428e&fire=f8d847&currStreakNum=f4edf7&sideNums=f4edf7&currStreakLabel=fe428e&sideLabels=b9a8c9&dates=9c89b3&hide_border=false" alt="GitHub contribution streak stats for M-logeshwaran" />
 
 <br/><br/>
@@ -201,7 +138,7 @@ flowchart LR
 
 <br/>
 
-<!-- 11. VISITOR COUNTER -->
+<!-- VISITOR COUNTER -->
 <img src="https://komarev.com/ghpvc/?username=M-logeshwaran&label=Mission+Visits&color=fe428e&style=flat-square&labelColor=141321" alt="Profile visitor counter" />
 
 </div>

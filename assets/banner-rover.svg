@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 132" width="920" height="132" role="img" aria-label="MINING_MONITOR_ROVER mission banner: Autonomous 6-wheel underground mine safety rover with ROS 2 Jazzy, base station (:8080) &amp; LoRa/UDP telemetry.">
+  <defs>
+    <linearGradient id="mb_rover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141321"/>
+      <stop offset="65%" stop-color="#211632"/>
+      <stop offset="100%" stop-color="#351d45"/>
+    </linearGradient>
+    <linearGradient id="bar_rover" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fe428e"/>
+      <stop offset="100%" stop-color="#f8d847"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="918" height="130" rx="14" fill="url(#mb_rover)" stroke="#fe428e" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="0" y="0" width="8" height="132" rx="4" fill="url(#bar_rover)"/>
+
+  <!-- Left glowing emblem -->
+  <g transform="translate(36, 28)">
+    <rect width="76" height="76" rx="16" fill="#181326" stroke="#fe428e" stroke-opacity="0.7" stroke-width="1.4"/>
+    <circle cx="38" cy="38" r="24" fill="#fe428e" fill-opacity="0.14"/>
+    <text x="38" y="44" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="800" fill="#f8d847">ROVER</text>
+  </g>
+
+  <!-- Text block -->
+  <g transform="translate(136, 26)">
+    <rect x="0" y="0" width="188" height="20" rx="10" fill="#fe428e" fill-opacity="0.2" stroke="#fe428e" stroke-opacity="0.65"/>
+    <circle cx="11" cy="10" r="3" fill="#f8d847">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="20" y="14" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#f8d847" letter-spacing="0.8">PROTOTYPE · SIMULATED</text>
+
+    <text x="0" y="48" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="24" font-weight="800" fill="#fff7fb">MINING_MONITOR_ROVER</text>
+    <text x="0" y="70" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13" fill="#e0d0e7">Autonomous 6-wheel underground mine safety rover with ROS 2 Jazzy, base station (:8080) &amp; LoRa/UDP telemetry.</text>
+    <text x="0" y="92" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#b9a8c9"><tspan fill="#fe428e">STACK</tspan>  ROS 2 Jazzy · Python · C++ · C · STM32 · Arduino · ESP32-CAM · Nav2</text>
+  </g>
+
+  <!-- Right subtle animated signal arc -->
+  <g transform="translate(860, 66)" fill="none" stroke="#f8d847" stroke-opacity="0.35" stroke-width="1.5">
+    <circle r="16" stroke-dasharray="6 6">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="28" stroke="#fe428e" stroke-opacity="0.25" stroke-dasharray="3 9">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="26s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="4" fill="#f8d847" opacity="0.85">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
