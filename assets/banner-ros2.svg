@@ -1,47 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 144" width="920" height="144" role="img" aria-label="ROS2_WORK mission banner with planetary ROS 2 node constellation and vision scanner icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" width="480" height="236" role="img" aria-label="ROS2_WORK card — rock/soil ML classifiers, joystick tester and PDF report node">
   <defs>
     <linearGradient id="brsBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0d1f21"/>
-      <stop offset="55%" stop-color="#112b2d"/>
-      <stop offset="100%" stop-color="#193a36"/>
+      <stop offset="0%" stop-color="#0d1f21"/><stop offset="60%" stop-color="#112b2d"/><stop offset="100%" stop-color="#19403b"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="918" height="142" rx="14" fill="url(#brsBg)" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.5"/>
-  <rect x="1" y="1" width="918" height="5" rx="3" fill="#34d399" opacity="0.72"/>
-  <!-- Orbital science node constellation on right -->
-  <g transform="translate(830, 72)" fill="none" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.2">
-    <ellipse rx="46" ry="18" transform="rotate(-18)"/>
-    <circle cx="0" cy="0" r="14" fill="#134e4a" stroke="#f8d847" stroke-width="1.6"/>
-    <circle cx="40" cy="-12" r="4" fill="#f8d847">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="-36" cy="14" r="3.5" fill="#fe428e"/>
+  <rect x="1" y="1" width="478" height="234" rx="16" fill="url(#brsBg)" stroke="#34d399" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="1" y="1" width="478" height="5" rx="3" fill="#34d399" opacity="0.78"/>
+  <!-- Orbital science node -->
+  <g transform="translate(414, 62)" fill="none" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.2">
+    <ellipse rx="36" ry="14" transform="rotate(-18)"/>
+    <circle r="11" fill="#134e4a" stroke="#f8d847" stroke-width="1.5"/>
+    <circle cx="31" cy="-9" r="3.5" fill="#f8d847"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="-28" cy="11" r="3" fill="#fe428e"/>
   </g>
-  <!-- Actual ROS2 9-dot Grid + Vision Lens Icon -->
-  <g transform="translate(28, 28)">
-    <rect width="90" height="88" rx="16" fill="#0b1a1c" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.4"/>
-    <!-- 3x3 ROS node dots -->
-    <g transform="translate(45, 44)">
-      <circle cx="-18" cy="-18" r="5.5" fill="#34d399"/>
-      <circle cx="0" cy="-18" r="5.5" fill="#34d399"/>
-      <circle cx="18" cy="-18" r="5.5" fill="#f8d847"/>
-      <circle cx="-18" cy="0" r="5.5" fill="#f8d847"/>
-      <circle cx="0" cy="0" r="6.8" fill="#fe428e"/>
-      <circle cx="18" cy="0" r="5.5" fill="#34d399"/>
-      <circle cx="-18" cy="18" r="5.5" fill="#34d399"/>
-      <circle cx="0" cy="18" r="5.5" fill="#f8d847"/>
-      <circle cx="18" cy="18" r="5.5" fill="#34d399"/>
-      <!-- Scanning brackets -->
-      <path d="M-28 -18 V-28 H-18 M18 -28 H28 V-18 M28 18 V28 H18 M-18 28 H-28 V18" fill="none" stroke="#f8d847" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- ROS2 9-dot Scanner Icon -->
+  <g transform="translate(24, 24)">
+    <rect width="78" height="74" rx="15" fill="#0b1a1c" stroke="#34d399" stroke-opacity="0.72" stroke-width="1.4"/>
+    <g transform="translate(39, 37)">
+      <circle cx="-15" cy="-15" r="4.8" fill="#34d399"/>
+      <circle cx="0" cy="-15" r="4.8" fill="#34d399"/>
+      <circle cx="15" cy="-15" r="4.8" fill="#f8d847"/>
+      <circle cx="-15" cy="0" r="4.8" fill="#f8d847"/>
+      <circle cx="0" cy="0" r="6" fill="#fe428e"/>
+      <circle cx="15" cy="0" r="4.8" fill="#34d399"/>
+      <circle cx="-15" cy="15" r="4.8" fill="#34d399"/>
+      <circle cx="0" cy="15" r="4.8" fill="#f8d847"/>
+      <circle cx="15" cy="15" r="4.8" fill="#34d399"/>
+      <path d="M-24 -15 V-24 H-15 M15 -24 H24 V-15 M24 15 V24 H15 M-15 24 H-24 V15" fill="none" stroke="#f8d847" stroke-width="1.7" stroke-linecap="round"/>
     </g>
   </g>
-  <!-- Text -->
-  <g transform="translate(142, 30)">
-    <rect x="0" y="0" width="176" height="20" rx="10" fill="#34d399" fill-opacity="0.18" stroke="#34d399" stroke-opacity="0.65"/>
-    <circle cx="11" cy="10" r="3" fill="#34d399"/>
-    <text x="20" y="14" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#6ee7b7" letter-spacing="0.8">ROBOTICS · ML &amp; PDF</text>
-    <text x="0" y="50" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="800" fill="#ecfdf5">ROS2_WORK</text>
-    <text x="0" y="72" font-family="system-ui, Segoe UI, sans-serif" font-size="13.2" fill="#d1fae5">Blur-filtered dataset capture, rock/soil ML classifiers, joystick tester &amp; PDF report node</text>
-    <text x="0" y="95" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#a7f3d0"><tspan fill="#34d399">STACK</tspan>  ROS 2 (rclpy) · Python · OpenCV · YOLOv8 · Keras · PyMuPDF · pygame</text>
+  <g transform="translate(116, 48)">
+    <rect width="166" height="22" rx="11" fill="#34d399" fill-opacity="0.18" stroke="#34d399" stroke-opacity="0.65"/>
+    <circle cx="12" cy="11" r="3" fill="#34d399"/>
+    <text x="22" y="15" font-family="ui-monospace, Menlo, monospace" font-size="9.8" font-weight="700" fill="#6ee7b7">ROBOTICS · ML &amp; PDF</text>
   </g>
+  <text x="24" y="132" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#ecfdf5">ROS2_WORK</text>
+  <text x="24" y="156" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#d1fae5">Blur-filtered dataset capture, rock/soil ML classifiers,</text>
+  <text x="24" y="174" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#d1fae5">2D joystick tester &amp; ROS 2 PDF report node.</text>
+  <line x1="24" y1="191" x2="456" y2="191" stroke="#1e4f48" stroke-width="1"/>
+  <text x="24" y="213" font-family="ui-monospace, Menlo, monospace" font-size="10.8" fill="#a7f3d0"><tspan fill="#34d399">rclpy</tspan> · OpenCV · YOLOv8 · Keras · PyMuPDF</text>
+  <text x="456" y="213" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#34d399">OPEN →</text>
 </svg>

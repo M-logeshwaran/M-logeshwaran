@@ -235,7 +235,7 @@ def render_svg(data: dict) -> str:
 '''
 
 
-def update_synced_text(data: dict, terminal_path: str, readme_path: str):
+def update_synced_text(data: dict, terminal_path: str, readme_path: str, missions_path: str = "assets/current-missions.svg"):
     lc = int(data.get("leetcode_count", 75))
     if os.path.exists(terminal_path):
         t = open(terminal_path, "r", encoding="utf-8").read()
@@ -247,6 +247,22 @@ def update_synced_text(data: dict, terminal_path: str, readme_path: str):
         if nt != t:
             open(terminal_path, "w", encoding="utf-8", newline="\n").write(nt)
             print(f"Updated {terminal_path} -> {lc} LEET_CODE solved")
+
+    if os.path.exists(missions_path):
+        m = open(missions_path, "r", encoding="utf-8").read()
+        nm = re.sub(
+            r'(<text y="6" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="800" fill="#f8d847">)\d+(</text>)',
+            rf"\g<1>{lc}\g<2>",
+            m,
+        )
+        nm = re.sub(
+            r"DSA in C\+\+ \(\d+ solved\)",
+            f"DSA in C++ ({lc} solved)",
+            nm,
+        )
+        if nm != m:
+            open(missions_path, "w", encoding="utf-8", newline="\n").write(nm)
+            print(f"Updated {missions_path} -> {lc} LEET_CODE solved")
 
     if os.path.exists(readme_path):
         r = open(readme_path, "r", encoding="utf-8").read()

@@ -1,50 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 144" width="920" height="144" role="img" aria-label="WINDOWS_GAME_TOOLS mission banner with neon game controller icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 236" width="480" height="236" role="img" aria-label="WINDOWS_GAME_TOOLS card — GameFun launcher and NexusInput controller bridge">
   <defs>
     <linearGradient id="bwBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#171026"/>
-      <stop offset="55%" stop-color="#27143e"/>
-      <stop offset="100%" stop-color="#3c184c"/>
+      <stop offset="0%" stop-color="#171026"/><stop offset="60%" stop-color="#27143e"/><stop offset="100%" stop-color="#40184f"/>
     </linearGradient>
     <pattern id="pix" width="22" height="22" patternUnits="userSpaceOnUse">
       <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#c084fc" stroke-width="0.6" opacity="0.16"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="918" height="142" rx="14" fill="url(#bwBg)" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.5"/>
-  <rect x="1" y="1" width="918" height="142" rx="14" fill="url(#pix)"/>
-  <rect x="1" y="1" width="918" height="5" rx="3" fill="#fe428e" opacity="0.75"/>
-  <!-- Floating arcade diamonds on right -->
-  <g transform="translate(830, 72)" opacity="0.75">
+  <rect x="1" y="1" width="478" height="234" rx="16" fill="url(#bwBg)" stroke="#c084fc" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="1" y="1" width="478" height="234" rx="16" fill="url(#pix)"/>
+  <rect x="1" y="1" width="478" height="5" rx="3" fill="#fe428e" opacity="0.8"/>
+  <!-- Arcade rotating diamond -->
+  <g transform="translate(414, 62)" opacity="0.8">
     <rect x="-18" y="-18" width="36" height="36" rx="7" fill="none" stroke="#fe428e" stroke-width="2" transform="rotate(45)">
-      <animateTransform attributeName="transform" type="rotate" values="45;135;45" dur="14s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="rotate" values="45;135;45" dur="12s" repeatCount="indefinite"/>
     </rect>
-    <circle cx="0" cy="0" r="6" fill="#f8d847">
-      <animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/>
-    </circle>
+    <circle r="5.5" fill="#f8d847"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/></circle>
   </g>
-  <!-- Actual detailed Game Controller Icon -->
-  <g transform="translate(28, 28)">
-    <rect width="90" height="88" rx="16" fill="#130d21" stroke="#fe428e" stroke-opacity="0.7" stroke-width="1.4"/>
-    <g transform="translate(11, 21)">
-      <path d="M16 14 C10 14 5 19 4 28 L2 40 C1.5 45 5.5 49 10 47 L20 38 H48 L58 47 C62.5 49 66.5 45 66 40 L64 28 C63 19 58 14 52 14 Z" fill="#2b1944" stroke="#c084fc" stroke-width="2"/>
-      <!-- D-pad -->
-      <path d="M16 22 v10 M11 27 h10" stroke="#f8d847" stroke-width="3" stroke-linecap="round"/>
-      <!-- Analog sticks -->
-      <circle cx="26" cy="34" r="3.4" fill="#130d21" stroke="#fe428e" stroke-width="1.6"/>
-      <circle cx="42" cy="34" r="3.4" fill="#130d21" stroke="#fe428e" stroke-width="1.6"/>
-      <!-- Face buttons -->
-      <circle cx="52" cy="22" r="2.2" fill="#f8d847"/>
-      <circle cx="57" cy="27" r="2.2" fill="#fe428e"/>
-      <circle cx="52" cy="32" r="2.2" fill="#34d399"/>
-      <circle cx="47" cy="27" r="2.2" fill="#38bdf8"/>
+  <!-- Game Controller Icon -->
+  <g transform="translate(24, 24)">
+    <rect width="78" height="74" rx="15" fill="#130d21" stroke="#fe428e" stroke-opacity="0.72" stroke-width="1.4"/>
+    <g transform="translate(8, 14)">
+      <path d="M14 12 C9 12 4.5 16.5 3.5 24 L2 35 C1.5 39.5 5 43 9 41 L18 33 H44 L53 41 C57 43 60.5 39.5 60 35 L58.5 24 C57.5 16.5 53 12 48 12 Z" fill="#2b1944" stroke="#c084fc" stroke-width="1.9"/>
+      <path d="M14 19 v9 M9.5 23.5 h9" stroke="#f8d847" stroke-width="2.6" stroke-linecap="round"/>
+      <circle cx="24" cy="30" r="3" fill="#130d21" stroke="#fe428e" stroke-width="1.5"/>
+      <circle cx="38" cy="30" r="3" fill="#130d21" stroke="#fe428e" stroke-width="1.5"/>
+      <circle cx="47" cy="19" r="2" fill="#f8d847"/>
+      <circle cx="51.5" cy="23.5" r="2" fill="#fe428e"/>
+      <circle cx="47" cy="28" r="2" fill="#34d399"/>
+      <circle cx="42.5" cy="23.5" r="2" fill="#38bdf8"/>
     </g>
   </g>
-  <!-- Text -->
-  <g transform="translate(142, 30)">
-    <rect x="0" y="0" width="194" height="20" rx="10" fill="#fe428e" fill-opacity="0.2" stroke="#fe428e" stroke-opacity="0.65"/>
-    <circle cx="11" cy="10" r="3" fill="#fe428e"/>
-    <text x="20" y="14" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700" fill="#f9a8d4" letter-spacing="0.8">WINDOWS · DESKTOP APPS</text>
-    <text x="0" y="50" font-family="system-ui, Segoe UI, sans-serif" font-size="25" font-weight="800" fill="#fdf4ff">WINDOWS_GAME_TOOLS</text>
-    <text x="0" y="72" font-family="system-ui, Segoe UI, sans-serif" font-size="13.2" fill="#e9d5ff">GameFun (8-store controller launcher &amp; tuning) + NexusInput (DirectInput → XInput bridge)</text>
-    <text x="0" y="95" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#c4b5fd"><tspan fill="#fe428e">STACK</tspan>  Tauri v2 · Rust · React · TypeScript · SQLite · Python · PyQt5 · ViGEmBus</text>
+  <g transform="translate(116, 48)">
+    <rect width="184" height="22" rx="11" fill="#fe428e" fill-opacity="0.2" stroke="#fe428e" stroke-opacity="0.65"/>
+    <circle cx="12" cy="11" r="3" fill="#fe428e"/>
+    <text x="22" y="15" font-family="ui-monospace, Menlo, monospace" font-size="9.8" font-weight="700" fill="#f9a8d4">WINDOWS · DESKTOP APPS</text>
   </g>
+  <text x="24" y="132" font-family="system-ui, Segoe UI, sans-serif" font-size="22" font-weight="800" fill="#fdf4ff">WINDOWS_GAME_TOOLS</text>
+  <text x="24" y="156" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#e9d5ff">GameFun (8-store controller launcher &amp; tuning) +</text>
+  <text x="24" y="174" font-family="system-ui, Segoe UI, sans-serif" font-size="12.6" fill="#e9d5ff">NexusInput (DirectInput → Xbox 360 bridge).</text>
+  <line x1="24" y1="191" x2="456" y2="191" stroke="#4d2666" stroke-width="1"/>
+  <text x="24" y="213" font-family="ui-monospace, Menlo, monospace" font-size="10.8" fill="#c4b5fd"><tspan fill="#fe428e">Tauri v2</tspan> · Rust · React · TS · SQLite · PyQt5</text>
+  <text x="456" y="213" text-anchor="end" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700" fill="#fe428e">OPEN →</text>
 </svg>

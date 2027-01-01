@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 348" width="960" height="348" role="img" aria-label="Current Missions HUD: DSA in C++ (75 solved), Robotics with Team Ad Astra, AI Tools and Vision, and Fun Self-Made Projects with AI Coding Agents">
+  <defs>
+    <linearGradient id="cmBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141321"/>
+      <stop offset="100%" stop-color="#1f1633"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fe428e" stop-opacity="0.35"/><stop offset="100%" stop-color="#141321" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowGold" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#f8d847" stop-opacity="0.35"/><stop offset="100%" stop-color="#141321" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#22d3ee" stop-opacity="0.35"/><stop offset="100%" stop-color="#141321" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glowViol" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#c084fc" stop-opacity="0.38"/><stop offset="100%" stop-color="#141321" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="346" rx="16" fill="url(#cmBg)" stroke="#472855" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <circle cx="34" cy="30" r="5" fill="#fe428e">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="48" y="35" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="17" font-weight="800" fill="#fff7fb">Current Missions</text>
+  <text x="928" y="35" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11" fill="#f8d847" letter-spacing="1.2">ACTIVE DECK // 04 OBJECTIVES</text>
+  <line x1="28" y1="50" x2="932" y2="50" stroke="#36224b" stroke-width="1"/>
+
+  <!-- Card 1: DSA (C++) -->
+  <g transform="translate(28, 68)">
+    <rect width="440" height="122" rx="13" fill="#1b152d" stroke="#fe428e" stroke-opacity="0.58" stroke-width="1.4"/>
+    <circle cx="64" cy="61" r="46" fill="url(#glowPink)"/>
+    <!-- Animated progress ring -->
+    <g transform="translate(64, 61)">
+      <circle r="31" fill="#151126" stroke="#342047" stroke-width="5"/>
+      <circle r="31" fill="none" stroke="#fe428e" stroke-width="5" stroke-linecap="round" stroke-dasharray="146 195" transform="rotate(-90)">
+        <animate attributeName="stroke-dasharray" values="120 195;156 195;120 195" dur="5.5s" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" repeatCount="indefinite"/>
+      </circle>
+      <text y="6" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="18" font-weight="800" fill="#f8d847">75</text>
+      <text y="19" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="7.5" fill="#d9c6e0">SOLVED</text>
+    </g>
+    <g transform="translate(118, 28)">
+      <rect width="74" height="18" rx="9" fill="#fe428e" fill-opacity="0.2" stroke="#fe428e" stroke-opacity="0.6"/>
+      <text x="37" y="12.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#f9a8d4">DAILY</text>
+      <text y="42" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="800" fill="#fff7fb">DSA in C++</text>
+      <text y="62" font-family="system-ui, Segoe UI, sans-serif" font-size="12" fill="#d9c6e0">Sharpening problem-solving patterns in</text>
+      <text y="79" font-family="ui-monospace, Menlo, monospace" font-size="11.2" fill="#f8d847">LEET_CODE (auto-synced count)</text>
+    </g>
+  </g>
+
+  <!-- Card 2: Robotics & Rover -->
+  <g transform="translate(492, 68)">
+    <rect width="440" height="122" rx="13" fill="#1b152d" stroke="#f8d847" stroke-opacity="0.58" stroke-width="1.4"/>
+    <circle cx="64" cy="61" r="46" fill="url(#glowGold)"/>
+    <!-- Animated mini radar scope -->
+    <g transform="translate(64, 61)">
+      <circle r="31" fill="#151126" stroke="#f8d847" stroke-opacity="0.5" stroke-width="1.6"/>
+      <circle r="19" fill="none" stroke="#f8d847" stroke-opacity="0.28" stroke-width="1"/>
+      <path d="M0 0 L28 -8 A30 30 0 0 1 28 8 Z" fill="#f8d847" opacity="0.32">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4.2s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="12" cy="-10" r="3" fill="#fe428e"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.1s" repeatCount="indefinite"/></circle>
+      <circle cx="0" cy="0" r="3" fill="#f8d847"/>
+    </g>
+    <g transform="translate(118, 28)">
+      <rect width="108" height="18" rx="9" fill="#f8d847" fill-opacity="0.18" stroke="#f8d847" stroke-opacity="0.6"/>
+      <text x="54" y="12.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#fde047">TEAM AD ASTRA</text>
+      <text y="42" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="800" fill="#fff7fb">Robotics &amp; Embedded</text>
+      <text y="62" font-family="system-ui, Segoe UI, sans-serif" font-size="12" fill="#d9c6e0">ROS 2 rover software, autonomy &amp;</text>
+      <text y="79" font-family="ui-monospace, Menlo, monospace" font-size="11.2" fill="#f8d847">STM32 · Arduino · ESP32-CAM · Nav2</text>
+    </g>
+  </g>
+
+  <!-- Card 3: AI Tools & Vision -->
+  <g transform="translate(28, 206)">
+    <rect width="440" height="122" rx="13" fill="#1b152d" stroke="#22d3ee" stroke-opacity="0.58" stroke-width="1.4"/>
+    <circle cx="64" cy="61" r="46" fill="url(#glowCyan)"/>
+    <!-- Animated voice / vision bar core -->
+    <g transform="translate(64, 61)">
+      <circle r="31" fill="#151126" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.6"/>
+      <rect x="-15" y="-6" width="5" height="12" rx="2.5" fill="#22d3ee"><animate attributeName="height" values="8;24;8" dur="1.7s" repeatCount="indefinite"/><animate attributeName="y" values="-4;-12;-4" dur="1.7s" repeatCount="indefinite"/></rect>
+      <rect x="-6" y="-14" width="5" height="28" rx="2.5" fill="#f8d847"><animate attributeName="height" values="28;10;28" dur="1.5s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="y" values="-14;-5;-14" dur="1.5s" begin="0.2s" repeatCount="indefinite"/></rect>
+      <rect x="3" y="-10" width="5" height="20" rx="2.5" fill="#22d3ee"><animate attributeName="height" values="10;30;10" dur="1.6s" begin="0.35s" repeatCount="indefinite"/><animate attributeName="y" values="-5;-15;-5" dur="1.6s" begin="0.35s" repeatCount="indefinite"/></rect>
+      <rect x="12" y="-6" width="5" height="12" rx="2.5" fill="#fe428e"><animate attributeName="height" values="18;8;18" dur="1.4s" begin="0.1s" repeatCount="indefinite"/><animate attributeName="y" values="-9;-4;-9" dur="1.4s" begin="0.1s" repeatCount="indefinite"/></rect>
+    </g>
+    <g transform="translate(118, 28)">
+      <rect width="92" height="18" rx="9" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee" stroke-opacity="0.6"/>
+      <text x="46" y="12.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#67e8f9">LOCAL + CV</text>
+      <text y="42" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="800" fill="#fff7fb">AI Tools &amp; Vision</text>
+      <text y="62" font-family="system-ui, Segoe UI, sans-serif" font-size="12" fill="#d9c6e0">Practical perception &amp; local assistant</text>
+      <text y="79" font-family="ui-monospace, Menlo, monospace" font-size="11.2" fill="#67e8f9">Ollama · OpenCV · YOLO · Keras</text>
+    </g>
+  </g>
+
+  <!-- Card 4: AI Agents & Fun Projects -->
+  <g transform="translate(492, 206)">
+    <rect width="440" height="122" rx="13" fill="#1b152d" stroke="#c084fc" stroke-opacity="0.58" stroke-width="1.4"/>
+    <circle cx="64" cy="61" r="46" fill="url(#glowViol)"/>
+    <!-- Animated orbiting agent nodes -->
+    <g transform="translate(64, 61)">
+      <circle r="31" fill="#151126" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1.6"/>
+      <ellipse rx="23" ry="9" fill="none" stroke="#c084fc" stroke-opacity="0.55" stroke-width="1.2" transform="rotate(-24)"/>
+      <ellipse rx="23" ry="9" fill="none" stroke="#fe428e" stroke-opacity="0.55" stroke-width="1.2" transform="rotate(32)"/>
+      <circle r="6" fill="#f8d847"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+        <circle cx="20" cy="0" r="3.6" fill="#fe428e"/>
+        <circle cx="-20" cy="0" r="3.2" fill="#22d3ee"/>
+      </g>
+    </g>
+    <g transform="translate(118, 28)">
+      <rect width="98" height="18" rx="9" fill="#c084fc" fill-opacity="0.18" stroke="#c084fc" stroke-opacity="0.62"/>
+      <text x="49" y="12.5" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700" fill="#e9d5ff">AGENT LAB</text>
+      <text y="42" font-family="system-ui, Segoe UI, sans-serif" font-size="17" font-weight="800" fill="#fff7fb">Fun Projects w/ AI Agents</text>
+      <text y="62" font-family="system-ui, Segoe UI, sans-serif" font-size="12" fill="#d9c6e0">Rapid prototyping &amp; side builds using</text>
+      <text y="79" font-family="ui-monospace, Menlo, monospace" font-size="10.8" fill="#e9d5ff">Codex · Claude Code · Antigravity · OSS</text>
+    </g>
+  </g>
+</svg>

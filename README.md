@@ -19,34 +19,40 @@
 
 <img src="./assets/divider.svg" alt="Animated rover crossing the frontier ridge" width="100%" />
 
-## 🎯 Current Missions
+<!-- 4. CREATIVE CURRENT MISSIONS HUD (auto-synced LEET_CODE count) -->
+<div align="center">
+<img src="./assets/current-missions.svg" alt="Current Missions HUD: DSA in C++ (auto-synced solved count), Robotics with Team Ad Astra, AI Tools and Vision, and Fun Projects with AI Coding Agents" width="100%" />
+</div>
 
-- **DSA (C++)** — Grinding patterns daily in [`LEET_CODE`](https://github.com/M-logeshwaran/LEET_CODE) (<b><!-- LEETCODE_COUNT_START -->75<!-- LEETCODE_COUNT_END --></b> accepted solutions).
-- **Robotics** — Building ROS 2 rover software and embedded firmware with **Team Ad Astra**.
-- **AI Tools & Vision** — Exploring computer vision (`OpenCV`, `YOLO`, `Keras`) and local LLM workflows (`Ollama`).
-- **Fun & Self-Made Projects with AI Agents** — Building experiments and side tools using **Codex**, **Claude Code**, **Antigravity**, local **Ollama**, and **open-source models**.
-
----
+<img src="./assets/divider.svg" alt="Animated rover crossing the frontier ridge" width="100%" />
 
 <div align="center">
 
 ## 🛠 Skills & Stack
 
-*Real brand icons — floating smoothly with names below and hover tooltips.*
+*Real brand icons with per-icon colored glow — click any deck to open full interactive hover pop-up.*
 
-<img src="./assets/skills-languages.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML5, CSS3, Bash, CMake, MySQL" width="100%" />
-
-<br/><br/>
-
-<img src="./assets/skills-robotics.svg" alt="Robotics and Embedded: ROS 2, Arduino, STM32, ESP32-CAM, Nav2 / SLAM, LoRa / UDP" width="100%" />
+<a href="./assets/skills-languages.svg">
+  <img src="./assets/skills-languages.svg" alt="Languages: C++, C, Python, Rust, TypeScript, JavaScript, HTML5, CSS3, Bash, CMake, MySQL" width="100%" />
+</a>
 
 <br/><br/>
 
-<img src="./assets/skills-ai-agents.svg" alt="AI, Vision and Coding Agents: OpenCV, TensorFlow, scikit-learn, YOLO v8/11, Ollama, Codex, Claude Code, Antigravity, Open Models" width="100%" />
+<a href="./assets/skills-robotics.svg">
+  <img src="./assets/skills-robotics.svg" alt="Robotics and Embedded: ROS 2, Arduino, STM32, ESP32-CAM, Nav2 / SLAM, LoRa / UDP" width="100%" />
+</a>
 
 <br/><br/>
 
-<img src="./assets/skills-platforms.svg" alt="Platforms and Dev Tools: Git, GitHub, VS Code, Jupyter, Anaconda, Windows, Ubuntu Linux, React, Vite, Tauri v2, PyQt5, SQLite, GitHub Actions" width="100%" />
+<a href="./assets/skills-ai-agents.svg">
+  <img src="./assets/skills-ai-agents.svg" alt="AI, Vision and Coding Agents: OpenCV, TensorFlow, scikit-learn, YOLO v8/11, Ollama, Codex, Claude Code, Antigravity, Open Models" width="100%" />
+</a>
+
+<br/><br/>
+
+<a href="./assets/skills-platforms.svg">
+  <img src="./assets/skills-platforms.svg" alt="Platforms and Dev Tools: Git, GitHub, VS Code, Jupyter, Anaconda, Windows, Ubuntu Linux, React, Vite, Tauri v2, PyQt5, SQLite, GitHub Actions" width="100%" />
+</a>
 
 </div>
 
@@ -54,34 +60,36 @@
 
 ## 🚀 Featured Missions
 
-<div align="center">
-
-<a href="https://github.com/M-logeshwaran/MINING_MONITOR_ROVER">
-  <img src="./assets/banner-rover.svg" alt="MINING_MONITOR_ROVER — underground mine safety rover prototype with 6-wheel rover icon" width="100%" />
-</a>
-<p><sub><em>Prototype: software-tested and simulated; rollover recovery &amp; motor firmware are not yet hardware-verified or field-certified.</em></sub></p>
-
-<br/>
-
-<a href="https://github.com/M-logeshwaran/PROJECT_JARVIS_">
-  <img src="./assets/banner-jarvis.svg" alt="PROJECT_JARVIS_ — Linux terminal and voice AI assistant powered by local Ollama models" width="100%" />
-</a>
-<p><sub><em>AI models run locally with Ollama; voice I/O (<code>recognize_google</code>, <code>edge-tts</code>) and web search use online services.</em></sub></p>
-
-<br/>
-
-<a href="https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS">
-  <img src="./assets/banner-gametools.svg" alt="WINDOWS_GAME_TOOLS — GameFun launcher and NexusInput controller bridge" width="100%" />
-</a>
-<p><sub><em>GameFun source is <code>v0.3.0</code>; pre-built installer in <code>Direct_Download/</code> is <code>v0.1.0</code>.</em></sub></p>
-
-<br/>
-
-<a href="https://github.com/M-logeshwaran/ROS2_WORK">
-  <img src="./assets/banner-ros2.svg" alt="ROS2_WORK — rock and soil ML classifiers, joystick tester and PDF report node" width="100%" />
-</a>
-
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/M-logeshwaran/MINING_MONITOR_ROVER">
+        <img src="./assets/banner-rover.svg" alt="MINING_MONITOR_ROVER — underground mine safety rover prototype with 6-wheel rover icon" width="100%" />
+      </a>
+      <sub><em>Prototype: simulated; hardware unverified.</em></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/M-logeshwaran/PROJECT_JARVIS_">
+        <img src="./assets/banner-jarvis.svg" alt="PROJECT_JARVIS_ — Linux terminal and voice AI assistant powered by local Ollama models" width="100%" />
+      </a>
+      <sub><em>Local LLMs; voice I/O &amp; search are online.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/M-logeshwaran/WINDOWS_GAME_TOOLS">
+        <img src="./assets/banner-gametools.svg" alt="WINDOWS_GAME_TOOLS — GameFun launcher and NexusInput controller bridge" width="100%" />
+      </a>
+      <sub><em>Source v0.3.0; installer in Direct_Download v0.1.0.</em></sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/M-logeshwaran/ROS2_WORK">
+        <img src="./assets/banner-ros2.svg" alt="ROS2_WORK — rock and soil ML classifiers, joystick tester and PDF report node" width="100%" />
+      </a>
+      <sub><em>YOLOv8 + Keras classifiers &amp; ROS 2 PDF node.</em></sub>
+    </td>
+  </tr>
+</table>
 
 <img src="./assets/divider.svg" alt="Animated rover crossing the frontier ridge" width="100%" />
 
@@ -96,11 +104,6 @@
 
 <!-- Live Streak Stats -->
 <img src="https://streak-stats.demolab.com/?user=M-logeshwaran&background=141321&border=472855&stroke=342047&ring=fe428e&fire=f8d847&currStreakNum=f4edf7&sideNums=f4edf7&currStreakLabel=fe428e&sideLabels=b9a8c9&dates=9c89b3&hide_border=false" alt="GitHub contribution streak stats for M-logeshwaran" />
-
-<br/><br/>
-
-<!-- 3D Contribution Graph (generated daily by .github/workflows/profile-3d-contrib.yml) -->
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph for M-logeshwaran" width="100%" />
 
 <br/><br/>
 
