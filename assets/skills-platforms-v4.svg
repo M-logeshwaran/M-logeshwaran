@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 314" width="1100" height="314" role="img" aria-label="Platforms &amp; Dev Tools: Git, GitHub, VS Code, Jupyter, Anaconda, Windows, Ubuntu Linux, React, Vite, Tauri v2, PyQt5, SQLite, GH Actions">
     <style>
-    @keyframes driftA { 0%, 100% { transform: translate3d(0, -11px, 0); } 50% { transform: translate3d(0, 9px, 0); } } 50% { transform: translate3d(0, 6px, 0); } }
-    @keyframes driftB { 0%, 100% { transform: translate3d(0, 9px, 0); } 50% { transform: translate3d(0, -11px, 0); } } 50% { transform: translate3d(0, -6px, 0); } }
-    @keyframes driftC { 0%, 100% { transform: translate3d(0, -9px, 0); } 50% { transform: translate3d(0, 10px, 0); } } 50% { transform: translate3d(0, 7px, 0); } }
-    @keyframes driftD { 0%, 100% { transform: translate3d(0, 10px, 0); } 50% { transform: translate3d(0, -9px, 0); } } 50% { transform: translate3d(0, -4px, 0); } }
+    @keyframes driftA { 0%, 100% { transform: translate3d(0, -11px, 0); } 50% { transform: translate3d(0, 9px, 0); } }
+    @keyframes driftB { 0%, 100% { transform: translate3d(0, 9px, 0); } 50% { transform: translate3d(0, -11px, 0); } }
+    @keyframes driftC { 0%, 100% { transform: translate3d(0, -9px, 0); } 50% { transform: translate3d(0, 10px, 0); } }
+    @keyframes driftD { 0%, 100% { transform: translate3d(0, 10px, 0); } 50% { transform: translate3d(0, -9px, 0); } }
     .flt { will-change: transform; }
     .f0 { animation: driftC 3.0s cubic-bezier(0.37, 0, 0.63, 1) -1.33s infinite; }
     .f1 { animation: driftD 2.73s cubic-bezier(0.37, 0, 0.63, 1) -2.42s infinite; }
