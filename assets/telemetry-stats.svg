@@ -11,7 +11,7 @@
   <rect x="1" y="1" width="918" height="240" rx="14" fill="url(#tmBg)" stroke="#472855" stroke-width="1.5"/>
 
   <text x="30" y="34" font-family="'Segoe UI', 'Helvetica Neue', Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#f8d847">Mission Telemetry  ·  M-logeshwaran</text>
-  <text x="890" y="34" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#9c89b3">Auto-synced 2027-01-01 14:27 UTC</text>
+  <text x="890" y="34" text-anchor="end" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.5" fill="#9c89b3">Auto-synced 2027-01-02 09:11 UTC</text>
   <line x1="30" y1="48" x2="890" y2="48" stroke="#342047" stroke-width="1"/>
 
   <g transform="translate(30, 68)" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace">
@@ -23,17 +23,17 @@
     <g transform="translate(216, 0)">
       <rect x="0" y="0" width="204" height="54" rx="9" fill="#1b152d" stroke="#3b2550"/>
       <text x="14" y="21" font-size="10.5" fill="#b9a8c9">STARS EARNED</text>
-      <text x="14" y="43" font-size="21" font-weight="700" fill="#f8d847">7</text>
+      <text x="14" y="43" font-size="21" font-weight="700" fill="#f8d847">1</text>
     </g>
     <g transform="translate(0, 66)">
       <rect x="0" y="0" width="204" height="54" rx="9" fill="#1b152d" stroke="#3b2550"/>
       <text x="14" y="21" font-size="10.5" fill="#b9a8c9">CONTRIBUTIONS (1Y)</text>
-      <text x="14" y="43" font-size="21" font-weight="700" fill="#f4edf7">219</text>
+      <text x="14" y="43" font-size="21" font-weight="700" fill="#f4edf7">223</text>
     </g>
     <g transform="translate(216, 66)">
       <rect x="0" y="0" width="204" height="54" rx="9" fill="#1b152d" stroke="#3b2550"/>
       <text x="14" y="21" font-size="10.5" fill="#b9a8c9">COMMITS / PRS</text>
-      <text x="14" y="43" font-size="21" font-weight="700" fill="#ff9bb4">196 <tspan font-size="13" fill="#b9a8c9">/ 16</tspan></text>
+      <text x="14" y="43" font-size="21" font-weight="700" fill="#ff9bb4">200 <tspan font-size="13" fill="#b9a8c9">/ 16</tspan></text>
     </g>
   </g>
 
@@ -44,26 +44,26 @@
     <g transform="translate(0, 28)">
       <rect x="0" y="0" width="390" height="12" rx="6" fill="#2a1f3d"/>
       <g clip-path="url(#langBarClip)">
-        <rect x="0.0" y="0" width="178.0" height="12" fill="#f8d847"/>
-        <rect x="178.0" y="0" width="60.7" height="12" fill="#38bdf8"/>
-        <rect x="238.6" y="0" width="39.7" height="12" fill="#fb7185"/>
-        <rect x="278.4" y="0" width="38.7" height="12" fill="#fe428e"/>
-        <rect x="317.1" y="0" width="34.8" height="12" fill="#ff7a59"/>
-        <rect x="351.9" y="0" width="38.1" height="12" fill="#c084fc"/>
+        <rect x="0.0" y="0" width="173.8" height="12" fill="#f8d847"/>
+        <rect x="173.8" y="0" width="54.9" height="12" fill="#38bdf8"/>
+        <rect x="228.7" y="0" width="35.9" height="12" fill="#fb7185"/>
+        <rect x="264.6" y="0" width="35.0" height="12" fill="#fe428e"/>
+        <rect x="299.6" y="0" width="31.4" height="12" fill="#ff7a59"/>
+        <rect x="331.1" y="0" width="58.9" height="12" fill="#9c89b3"/>
       </g>
     </g>
     <g transform="translate(0, 68)">
-      <g transform="translate(0, 0)"><circle cx="5" cy="-4" r="4.5" fill="#f8d847"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">Python</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">45.6%</text></g>
-      <g transform="translate(198, 0)"><circle cx="5" cy="-4" r="4.5" fill="#38bdf8"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">TypeScript</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">15.6%</text></g>
-      <g transform="translate(0, 24)"><circle cx="5" cy="-4" r="4.5" fill="#fb7185"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">HTML</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">10.2%</text></g>
-      <g transform="translate(198, 24)"><circle cx="5" cy="-4" r="4.5" fill="#fe428e"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">C++</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">9.9%</text></g>
-      <g transform="translate(0, 48)"><circle cx="5" cy="-4" r="4.5" fill="#ff7a59"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">Rust</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">8.9%</text></g>
-      <g transform="translate(198, 48)"><circle cx="5" cy="-4" r="4.5" fill="#c084fc"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">CSS</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">4.6%</text></g>
+      <g transform="translate(0, 0)"><circle cx="5" cy="-4" r="4.5" fill="#f8d847"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">Python</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">44.6%</text></g>
+      <g transform="translate(198, 0)"><circle cx="5" cy="-4" r="4.5" fill="#38bdf8"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">TypeScript</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">14.1%</text></g>
+      <g transform="translate(0, 24)"><circle cx="5" cy="-4" r="4.5" fill="#fb7185"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">HTML</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">9.2%</text></g>
+      <g transform="translate(198, 24)"><circle cx="5" cy="-4" r="4.5" fill="#fe428e"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">C++</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">9.0%</text></g>
+      <g transform="translate(0, 48)"><circle cx="5" cy="-4" r="4.5" fill="#ff7a59"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">Rust</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">8.1%</text></g>
+      <g transform="translate(198, 48)"><circle cx="5" cy="-4" r="4.5" fill="#9c89b3"/><text x="16" y="0" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#f4edf7">Kotlin</text><text x="176" y="0" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11.5" fill="#b9a8c9">6.3%</text></g>
     </g>
   </g>
 
   <!-- Latest activity footer bar -->
   <rect x="30" y="202" width="860" height="24" rx="6" fill="#19132a" stroke="#342047"/>
   <circle cx="44" cy="214" r="3.5" fill="#34d399"/>
-  <text x="56" y="218" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.8" fill="#d9c6e0">LATEST PUSH: <tspan fill="#f8d847">C_WORK</tspan> (2027-01-01)   ·   LEET_CODE: <tspan fill="#fe428e">75 C++ solved</tspan></text>
+  <text x="56" y="218" font-family="'DejaVu Sans Mono', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="10.8" fill="#d9c6e0">LATEST PUSH: <tspan fill="#f8d847">WINDOWS_GAME_TOOLS</tspan> (2027-01-01)   ·   LEET_CODE: <tspan fill="#fe428e">75 C++ solved</tspan></text>
 </svg>
